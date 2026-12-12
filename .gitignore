@@ -45,3 +45,6 @@ next-env.d.ts
 
 # local upload artifacts (superseded by Netlify Blobs)
 /public/uploads/
+
+# Local Netlify folder
+.netlify

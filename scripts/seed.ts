@@ -1,11 +1,7 @@
-import postgres from "postgres";
-import { drizzle } from "drizzle-orm/postgres-js";
 import { eq } from "drizzle-orm";
-import { categories, articles } from "../src/lib/schema";
+import { db } from "../db";
+import { categories, articles } from "../db/schema";
 import seedData from "./seedData.json";
-
-const client = postgres(process.env.DATABASE_URL!);
-const db = drizzle(client);
 
 async function main() {
   for (const category of seedData.categories) {
@@ -66,7 +62,4 @@ main()
   .catch((e) => {
     console.error(e);
     process.exit(1);
-  })
-  .finally(async () => {
-    await client.end();
   });

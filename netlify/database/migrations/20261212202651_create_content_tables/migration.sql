@@ -1,5 +1,5 @@
 CREATE TABLE "Ad" (
-	"id" text PRIMARY KEY NOT NULL,
+	"id" text PRIMARY KEY,
 	"imageUrl" text NOT NULL,
 	"partnerUrl" text NOT NULL,
 	"placement" text DEFAULT 'in_content' NOT NULL,
@@ -9,27 +9,25 @@ CREATE TABLE "Ad" (
 );
 --> statement-breakpoint
 CREATE TABLE "Article" (
-	"id" text PRIMARY KEY NOT NULL,
-	"slug" text NOT NULL,
+	"id" text PRIMARY KEY,
+	"slug" text NOT NULL UNIQUE,
 	"categoryId" text NOT NULL,
 	"content" text NOT NULL,
 	"published" boolean DEFAULT true NOT NULL,
 	"showImages" boolean DEFAULT false NOT NULL,
 	"createdAt" timestamp DEFAULT now() NOT NULL,
-	"updatedAt" timestamp DEFAULT now() NOT NULL,
-	CONSTRAINT "Article_slug_unique" UNIQUE("slug")
+	"updatedAt" timestamp DEFAULT now() NOT NULL
 );
 --> statement-breakpoint
 CREATE TABLE "Category" (
-	"id" text PRIMARY KEY NOT NULL,
-	"slug" text NOT NULL,
+	"id" text PRIMARY KEY,
+	"slug" text NOT NULL UNIQUE,
 	"translations" text NOT NULL,
-	"createdAt" timestamp DEFAULT now() NOT NULL,
-	CONSTRAINT "Category_slug_unique" UNIQUE("slug")
+	"createdAt" timestamp DEFAULT now() NOT NULL
 );
 --> statement-breakpoint
 CREATE TABLE "Visit" (
-	"id" text PRIMARY KEY NOT NULL,
+	"id" text PRIMARY KEY,
 	"visitorId" text NOT NULL,
 	"path" text NOT NULL,
 	"locale" text NOT NULL,
@@ -42,4 +40,4 @@ CREATE TABLE "Visit" (
 	"createdAt" timestamp DEFAULT now() NOT NULL
 );
 --> statement-breakpoint
-ALTER TABLE "Article" ADD CONSTRAINT "Article_categoryId_Category_id_fk" FOREIGN KEY ("categoryId") REFERENCES "public"."Category"("id") ON DELETE no action ON UPDATE no action;
+ALTER TABLE "Article" ADD CONSTRAINT "Article_categoryId_Category_id_fkey" FOREIGN KEY ("categoryId") REFERENCES "Category"("id");
