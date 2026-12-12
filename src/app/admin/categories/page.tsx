@@ -67,7 +67,7 @@ export default function AdminCategoriesPage() {
 
       <form
         onSubmit={handleCreate}
-        className="bg-white rounded-xl border border-slate-200 p-5 grid grid-cols-1 md:grid-cols-5 gap-3 items-end"
+        className="bg-white rounded-xl border border-slate-200 p-5 grid grid-cols-1 sm:grid-cols-2 md:grid-cols-5 gap-3 items-end"
       >
         <div className="flex flex-col gap-1">
           <label className="text-xs font-medium text-slate-600">Slug</label>
@@ -118,16 +118,16 @@ export default function AdminCategoriesPage() {
         {categories.map((c) => {
           const t = JSON.parse(c.translations);
           return (
-            <div key={c.id} className="flex items-center justify-between p-4">
-              <div>
+            <div key={c.id} className="flex items-center justify-between gap-3 p-4">
+              <div className="min-w-0">
                 <p className="font-semibold text-slate-800">{t.hy?.name}</p>
-                <p className="text-xs text-slate-500">
+                <p className="text-xs text-slate-500 break-all">
                   /{c.slug} · {t.ru?.name} · {t.en?.name}
                 </p>
               </div>
               <button
                 onClick={() => handleDelete(c.id)}
-                className="text-sm text-red-600 hover:underline"
+                className="shrink-0 text-sm text-red-600 hover:underline"
               >
                 Delete
               </button>

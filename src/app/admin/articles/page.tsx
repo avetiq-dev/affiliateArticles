@@ -35,7 +35,7 @@ export default function AdminArticlesPage() {
 
   return (
     <div className="flex flex-col gap-6">
-      <div className="flex items-center justify-between">
+      <div className="flex items-center justify-between gap-3">
         <h1 className="text-2xl font-bold text-slate-900">Articles</h1>
         <Link
           href="/admin/articles/new"
@@ -50,10 +50,10 @@ export default function AdminArticlesPage() {
           const content = parseArticleContent(a.content);
           const categoryTranslations = JSON.parse(a.category.translations);
           return (
-            <div key={a.id} className="flex items-center justify-between p-4">
-              <div>
-                <p className="font-semibold text-slate-800">{content.hy.title}</p>
-                <p className="text-xs text-slate-500">
+            <div key={a.id} className="flex flex-col sm:flex-row sm:items-center justify-between gap-2 sm:gap-4 p-4">
+              <div className="min-w-0">
+                <p className="font-semibold text-slate-800 break-words">{content.hy.title}</p>
+                <p className="text-xs text-slate-500 break-all">
                   /{a.slug} · {categoryTranslations.hy?.name} ·{" "}
                   {a.published ? (
                     <span className="text-green-600">Published</span>
@@ -62,7 +62,7 @@ export default function AdminArticlesPage() {
                   )}
                 </p>
               </div>
-              <div className="flex items-center gap-4">
+              <div className="flex shrink-0 items-center gap-4">
                 <Link href={`/admin/articles/${a.id}`} className="text-sm text-indigo-600 hover:underline">
                   Edit
                 </Link>

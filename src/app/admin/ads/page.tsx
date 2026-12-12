@@ -191,7 +191,7 @@ export default function AdminAdsPage() {
 
       <form
         onSubmit={handleCreate}
-        className="bg-white rounded-xl border border-slate-200 p-5 flex flex-col gap-4"
+        className="bg-white rounded-xl border border-slate-200 p-4 sm:p-5 flex flex-col gap-4"
       >
         <div className="grid grid-cols-1 md:grid-cols-2 gap-4">
           <div className="flex flex-col gap-1">
@@ -222,7 +222,7 @@ export default function AdminAdsPage() {
         </div>
 
         <div className="flex flex-col gap-1">
-          <div className="flex items-center justify-between">
+          <div className="flex flex-wrap items-center justify-between gap-2">
             <label className="text-xs font-medium text-slate-600">Image</label>
             <span className="inline-flex items-center gap-1 text-[11px] font-semibold text-indigo-700 bg-indigo-50 rounded-full px-2.5 py-0.5">
               Required size: {selected.ratioLabel} &middot; {selected.sizeHint}
@@ -230,7 +230,7 @@ export default function AdminAdsPage() {
           </div>
           <div className="flex items-center gap-2">
             <input
-              className="flex-1 border border-slate-300 rounded-md px-2 py-1.5 text-sm"
+              className="min-w-0 flex-1 border border-slate-300 rounded-md px-2 py-1.5 text-sm"
               value={imageUrl}
               onChange={(e) => setImageUrl(e.target.value)}
               placeholder="https://... or upload a file"
@@ -272,7 +272,7 @@ export default function AdminAdsPage() {
             <h2 className="text-sm font-semibold text-slate-700 uppercase tracking-wide">
               {p.label} <span className="text-slate-400 normal-case">({p.ratioLabel})</span>
             </h2>
-            <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-4">
+            <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-4">
               {group.map((ad) => (
                 <div
                   key={ad.id}

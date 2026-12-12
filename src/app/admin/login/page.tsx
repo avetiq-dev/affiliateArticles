@@ -32,7 +32,7 @@ export default function AdminLoginPage() {
     <div className="min-h-screen flex items-center justify-center bg-slate-100 px-4">
       <form
         onSubmit={handleSubmit}
-        className="bg-white rounded-xl shadow-md p-8 w-full max-w-sm flex flex-col gap-4"
+        className="bg-white rounded-xl shadow-md p-6 sm:p-8 w-full max-w-sm flex flex-col gap-4"
       >
         <h1 className="text-xl font-bold text-slate-900 text-center">Admin Login</h1>
         <div className="flex flex-col gap-1">
