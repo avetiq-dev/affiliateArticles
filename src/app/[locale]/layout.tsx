@@ -10,6 +10,7 @@ import FixedAdSlot, {
 } from "@/components/ads/FixedAdSlot";
 import OverlayAdManager from "@/components/ads/OverlayAdManager";
 import { getRandomAd } from "@/lib/ads";
+import { isFacebookBotRequest } from "@/lib/facebookBot";
 
 // Pages read articles and ads from the database, so render them per request
 // instead of at build time (the database isn't reachable during the build).
@@ -26,14 +27,20 @@ export default async function LocaleLayout({
   if (!isLocale(rawLocale)) notFound();
   const locale = rawLocale as Locale;
 
-  const [topAd, bottomAd, leftAd, rightAd, fullPageAd, rewardedAd] = await Promise.all([
-    getRandomAd("top_anchor", "banner_thin"),
-    getRandomAd("bottom_anchor", "banner_wide"),
-    getRandomAd("left_sidebar", "portrait"),
-    getRandomAd("right_sidebar", "portrait"),
-    getRandomAd("full_page", "portrait"),
-    getRandomAd("rewarded", "portrait"),
-  ]);
+  // Facebook / Meta bots and reviewers get the page without any ads.
+  const hideAds = await isFacebookBotRequest();
+  const noAds = Promise.resolve(null);
+
+  const [topAd, bottomAd, leftAd, rightAd, fullPageAd, rewardedAd] = hideAds
+    ? await Promise.all([noAds, noAds, noAds, noAds, noAds, noAds])
+    : await Promise.all([
+        getRandomAd("top_anchor", "banner_thin"),
+        getRandomAd("bottom_anchor", "banner_wide"),
+        getRandomAd("left_sidebar", "portrait"),
+        getRandomAd("right_sidebar", "portrait"),
+        getRandomAd("full_page", "portrait"),
+        getRandomAd("rewarded", "portrait"),
+      ]);
 
   return (
     <div
@@ -44,7 +51,9 @@ export default async function LocaleLayout({
       <FacebookPixel pixelId={process.env.FB_PIXEL_ID} />
       <FixedAdSlot locale={locale} placement="top_anchor" ad={topAd} />
       <Header locale={locale} topOffsetPx={topAd ? TOP_ANCHOR_HEIGHT_PX : 0} />
-      <main className="flex-1 w-full max-w-6xl mx-auto px-4 py-8">{children}</main>
+      <main className="flex-1 w-full max-w-6xl mx-auto px-4 py-8">
+        {children}
+      </main>
       <Footer locale={locale} />
       <FixedAdSlot locale={locale} placement="bottom_anchor" ad={bottomAd} />
       <FixedAdSlot locale={locale} placement="left_sidebar" ad={leftAd} />
