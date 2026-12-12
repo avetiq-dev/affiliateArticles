@@ -1,6 +1,7 @@
 "use client";
 
-import { useState } from "react";
+import { useEffect, useRef, useState } from "react";
+import { useImageReady } from "./useImageReady";
 
 export default function DismissibleAd({
   imageUrl,
@@ -22,8 +23,19 @@ export default function DismissibleAd({
   onClose?: () => void;
 }) {
   const [visible, setVisible] = useState(true);
+  const { status, imgProps } = useImageReady();
 
-  if (!visible) return null;
+  // An ad whose image fails to load is treated as dismissed, so the layout
+  // (e.g. the space reserved under the top anchor) collapses.
+  const onCloseRef = useRef(onClose);
+  useEffect(() => {
+    onCloseRef.current = onClose;
+  });
+  useEffect(() => {
+    if (status === "error") onCloseRef.current?.();
+  }, [status]);
+
+  if (!visible || status === "error") return null;
 
   function dismiss() {
     setVisible(false);
@@ -31,7 +43,12 @@ export default function DismissibleAd({
   }
 
   return (
-    <div className={wrapperClassName}>
+    <div
+      className={`${wrapperClassName} transition-opacity duration-300 ${
+        status === "ready" ? "opacity-100" : "opacity-0 pointer-events-none"
+      }`}
+      aria-hidden={status !== "ready"}
+    >
       <div className="relative inline-flex flex-col gap-1">
         {labelStyle === "above" && (
           <span className="self-start text-[10px] font-semibold uppercase tracking-widest text-slate-400">
@@ -53,7 +70,7 @@ export default function DismissibleAd({
           )}
           <a href={partnerUrl} rel="sponsored noopener noreferrer" target="_blank" className="block">
             {/* eslint-disable-next-line @next/next/no-img-element */}
-            <img src={imageUrl} alt="" className={imgClassName} />
+            <img {...imgProps} src={imageUrl} alt="" className={imgClassName} />
           </a>
         </div>
       </div>

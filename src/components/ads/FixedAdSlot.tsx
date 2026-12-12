@@ -3,6 +3,7 @@
 import type { Locale } from "@/lib/i18n";
 import { t } from "@/lib/i18n";
 import type { AdRecord } from "@/lib/ads";
+import { adHref } from "@/lib/adLink";
 import DismissibleAd from "./DismissibleAd";
 
 export const TOP_ANCHOR_HEIGHT_PX = 96;
@@ -48,7 +49,7 @@ export default function FixedAdSlot({
   return (
     <DismissibleAd
       imageUrl={ad.imageUrl}
-      partnerUrl={ad.partnerUrl}
+      partnerUrl={adHref(ad.id, locale)}
       label={t(locale, "ad_placeholder")}
       closeLabel={t(locale, "ad_close")}
       wrapperClassName={config.wrapperClassName}

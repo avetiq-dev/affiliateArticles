@@ -38,3 +38,8 @@ export async function getRandomAd(
 
   return rows[0] ?? null;
 }
+
+export async function getAdById(id: string): Promise<AdRecord | null> {
+  const rows = await db.select().from(ads).where(eq(ads.id, id)).limit(1);
+  return rows[0] ?? null;
+}
