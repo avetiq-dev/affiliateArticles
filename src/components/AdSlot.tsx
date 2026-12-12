@@ -2,6 +2,7 @@ import type { Locale } from "@/lib/i18n";
 import { t } from "@/lib/i18n";
 import { getRandomAd } from "@/lib/ads";
 import { adHref } from "@/lib/adLink";
+import { isFacebookBotRequest } from "@/lib/facebookBot";
 import InlineAdLink from "@/components/ads/InlineAdLink";
 
 export default async function AdSlot({
@@ -11,6 +12,9 @@ export default async function AdSlot({
   variant?: "banner" | "square" | "inline";
 }) {
   const sizeClasses = "w-full aspect-[768/192] max-h-48";
+
+  // No ads (not even the placeholder box) for Facebook / Meta bots.
+  if (await isFacebookBotRequest()) return null;
 
   const ad = await getRandomAd("in_content", "banner_wide");
 

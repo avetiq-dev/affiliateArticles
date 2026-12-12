@@ -2,6 +2,7 @@ import type { Metadata } from "next";
 import { redirect } from "next/navigation";
 import { getAdById } from "@/lib/ads";
 import { defaultLocale, getDictionary, isLocale, type Locale } from "@/lib/i18n";
+import { isFacebookBotRequest } from "@/lib/facebookBot";
 import AdBridge from "./AdBridge";
 
 export const dynamic = "force-dynamic";
@@ -30,6 +31,9 @@ export default async function GoPage({
   const [{ id }, { lang }] = await Promise.all([params, searchParams]);
   const rawLang = Array.isArray(lang) ? lang[0] : lang;
   const locale: Locale = rawLang && isLocale(rawLang) ? rawLang : defaultLocale;
+
+  // Bots never see the ad bridge (and never fire an AddToCart event).
+  if (await isFacebookBotRequest()) redirect(`/${locale}`);
 
   const ad = await getAdById(id);
   if (!ad || !isSafeUrl(ad.partnerUrl)) redirect(`/${locale}`);
