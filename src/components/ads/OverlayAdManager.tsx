@@ -2,6 +2,8 @@
 
 import { useEffect, useState } from "react";
 import type { AdRecord } from "@/lib/ads";
+import { adHref } from "@/lib/adLink";
+import { preloadImage } from "./useImageReady";
 
 const FULL_PAGE_SHOW_DELAY_MS = 1500;
 const FULL_PAGE_AUTO_DISMISS_MS = 8000;
@@ -15,11 +17,13 @@ export default function OverlayAdManager({
   rewardedAd,
   label,
   closeLabel,
+  locale,
 }: {
   fullPageAd: AdRecord | null;
   rewardedAd: AdRecord | null;
   label: string;
   closeLabel: string;
+  locale: string;
 }) {
   const [active, setActive] = useState<{ ad: AdRecord; kind: "full_page" | "rewarded" } | null>(
     null
@@ -37,23 +41,36 @@ export default function OverlayAdManager({
     if (!chosen) return;
 
     if (chosen.kind === "full_page") {
-      const showTimer = setTimeout(() => {
+      // Show only after both the delay has passed and the image is fully loaded.
+      let cancelled = false;
+      const delay = new Promise((r) => setTimeout(r, FULL_PAGE_SHOW_DELAY_MS));
+      Promise.all([preloadImage(chosen.ad.imageUrl), delay]).then(([loaded]) => {
+        if (cancelled || !loaded) return;
         setActive(chosen);
         setCanClose(true);
-      }, FULL_PAGE_SHOW_DELAY_MS);
-      return () => clearTimeout(showTimer);
+      });
+      return () => {
+        cancelled = true;
+      };
     }
 
     let minDelayPassed = false;
     let scrolledEnough = false;
+    let imageLoaded = false;
     let shown = false;
+    let cancelled = false;
 
     const tryShow = () => {
-      if (shown || !minDelayPassed || !scrolledEnough) return;
+      if (cancelled || shown || !minDelayPassed || !scrolledEnough || !imageLoaded) return;
       shown = true;
       setActive(chosen);
       setCanClose(false);
     };
+
+    preloadImage(chosen.ad.imageUrl).then((loaded) => {
+      imageLoaded = loaded;
+      tryShow();
+    });
 
     const minDelayTimer = setTimeout(() => {
       minDelayPassed = true;
@@ -72,6 +89,7 @@ export default function OverlayAdManager({
     onScroll();
 
     return () => {
+      cancelled = true;
       clearTimeout(minDelayTimer);
       window.removeEventListener("scroll", onScroll);
     };
@@ -122,7 +140,7 @@ export default function OverlayAdManager({
           {canClose ? "×" : closeCountdown}
         </button>
         <a
-          href={active.ad.partnerUrl}
+          href={adHref(active.ad.id, locale)}
           rel="sponsored noopener noreferrer"
           target="_blank"
           className="block max-h-[80vh]"

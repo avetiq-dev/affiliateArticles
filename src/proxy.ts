@@ -25,6 +25,7 @@ export async function proxy(request: NextRequest) {
   if (
     pathname.startsWith("/admin") ||
     pathname.startsWith("/api") ||
+    pathname.startsWith("/go/") ||
     pathname.startsWith("/_next") ||
     pathname.includes(".")
   ) {

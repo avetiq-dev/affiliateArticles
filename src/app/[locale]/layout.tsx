@@ -3,6 +3,7 @@ import { isLocale, type Locale, t } from "@/lib/i18n";
 import Header from "@/components/Header";
 import Footer from "@/components/Footer";
 import VisitTracker from "@/components/VisitTracker";
+import FacebookPixel from "@/components/FacebookPixel";
 import FixedAdSlot, {
   TOP_ANCHOR_HEIGHT_PX,
   BOTTOM_ANCHOR_HEIGHT_PX,
@@ -40,6 +41,7 @@ export default async function LocaleLayout({
       style={{ paddingBottom: bottomAd ? BOTTOM_ANCHOR_HEIGHT_PX : 0 }}
     >
       <VisitTracker locale={locale} />
+      <FacebookPixel pixelId={process.env.FB_PIXEL_ID} />
       <FixedAdSlot locale={locale} placement="top_anchor" ad={topAd} />
       <Header locale={locale} topOffsetPx={topAd ? TOP_ANCHOR_HEIGHT_PX : 0} />
       <main className="flex-1 w-full max-w-6xl mx-auto px-4 py-8">{children}</main>
@@ -52,6 +54,7 @@ export default async function LocaleLayout({
         rewardedAd={rewardedAd}
         label={t(locale, "ad_placeholder")}
         closeLabel={t(locale, "ad_close")}
+        locale={locale}
       />
     </div>
   );
