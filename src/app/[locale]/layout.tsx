@@ -10,9 +10,9 @@ import FixedAdSlot, {
 import OverlayAdManager from "@/components/ads/OverlayAdManager";
 import { getRandomAd } from "@/lib/ads";
 
-export function generateStaticParams() {
-  return [{ locale: "hy" }, { locale: "ru" }, { locale: "en" }];
-}
+// Pages read articles and ads from the database, so render them per request
+// instead of at build time (the database isn't reachable during the build).
+export const dynamic = "force-dynamic";
 
 export default async function LocaleLayout({
   children,
