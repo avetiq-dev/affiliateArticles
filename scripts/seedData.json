@@ -1,0 +1,579 @@
+{
+  "categories": [
+    {
+      "slug": "technology",
+      "translations": {
+        "hy": { "name": "Տեխնոլոգիա" },
+        "ru": { "name": "Технологии" },
+        "en": { "name": "Technology" }
+      },
+      "articles": [
+        {
+          "slug": "smart-home-devices-guide",
+          "content": {
+            "hy": {
+              "title": "Խելացի տան սարքեր. ինչից սկսել",
+              "intro": "Խելացի տան տեխնոլոգիաները վերջին տարիներին դարձել են շատ ավելի մատչելի և հեշտ տեղադրվող։ Լույսերից մինչև ջերմաստիճանի կարգավորիչներ, այս սարքերը կարող են հարմարավետություն և խնայողություն բերել առօրյային։ Այս հոդվածում կքննարկենք, թե ինչպես ճիշտ մոտենալ խելացի տան կազմակերպմանը։",
+              "sections": [
+                { "subtitle": "Ինչից սկսել", "text": "Խելացի տուն կառուցելիս լավագույնն է սկսել մեկ կամ երկու սարքից, այլ ոչ թե միանգամից ամբողջ համակարգից։ Շատ օգտատերեր նախընտրում են սկսել խելացի լամպերից կամ վարդակներից, քանի որ դրանք էժան են և հեշտ տեղադրվող։ Սա թույլ է տալիս ծանոթանալ հավելվածին և համակարգի աշխատանքին՝ առանց մեծ ներդրում կատարելու։ Փորձից հետո կարելի է աստիճանաբար ընդլայնել համակարգը։" },
+                { "subtitle": "Համատեղելիության կարևորությունը", "text": "Խելացի սարքեր ընտրելիս կարևոր է ուշադրություն դարձնել, թե դրանք ինչ համակարգերի հետ են համատեղելի։ Որոշ սարքեր աշխատում են միայն կոնկրետ հավելվածների կամ ձայնային օգնականների հետ, մինչդեռ ուրիշները ունեն ավելի լայն աջակցություն։ Նախքան գնումը արժե ստուգել, թե արդյոք սարքը կաշխատի ձեր արդեն իսկ ունեցած սարքերի հետ։ Համատեղելիության հարցը անտեսելը հաճախ հանգեցնում է հիասթափության և լրացուցիչ ծախսերի։" },
+                { "subtitle": "Անվտանգության հիմնական սկզբունքները", "text": "Խելացի տան սարքերը միացված են ինտերնետին, ուստի անվտանգությունը պետք է լինի առաջնահերթություն։ Միշտ փոխեք սարքերի լռելյայն գաղտնաբառերը և պարբերաբար թարմացրեք ծրագրակազմը։ Առանձին ցանց ստեղծելը խելացի սարքերի համար կարող է նվազեցնել ռիսկերը՝ հիմնական ցանցից առանձնացնելով դրանք։ Այս պարզ քայլերը զգալիորեն բարձրացնում են ընտանիքի տվյալների պաշտպանվածությունը։" },
+                { "subtitle": "Եզրակացություն և հետագա քայլեր", "text": "Խելացի տան տեխնոլոգիաները կարող են էապես բարելավել առօրյա կյանքի հարմարավետությունը, եթե ճիշտ պլանավորվեն։ Սկսելով փոքրից, ուշադրություն դարձնելով համատեղելիությանը և անվտանգությանը՝ կարելի է կառուցել հուսալի և օգտակար համակարգ։ Ժամանակի ընթացքում արժե վերանայել կարիքները և ավելացնել նոր սարքեր՝ ըստ անհրաժեշտության։ Այսպիսով, խելացի տունը կդառնա ոչ թե բեռ, այլ իրական օգնական։" }
+              ]
+            },
+            "ru": {
+              "title": "Устройства для умного дома: с чего начать",
+              "intro": "Технологии умного дома за последние годы стали намного доступнее и проще в установке. От освещения до термостатов — такие устройства способны сделать повседневную жизнь удобнее и экономичнее. В этой статье мы рассмотрим, как грамотно подойти к организации умного дома.",
+              "sections": [
+                { "subtitle": "С чего начать", "text": "При создании умного дома лучше всего начинать с одного-двух устройств, а не сразу со всей системы. Многие пользователи предпочитают начинать с умных лампочек или розеток, поскольку они недороги и легко устанавливаются. Это позволяет освоиться с приложением и принципом работы системы без крупных вложений. После первого опыта систему можно постепенно расширять." },
+                { "subtitle": "Важность совместимости", "text": "При выборе умных устройств важно обращать внимание на то, с какими платформами они совместимы. Некоторые устройства работают только с определёнными приложениями или голосовыми помощниками, тогда как другие поддерживают более широкий спектр систем. Перед покупкой стоит проверить, будет ли устройство работать с тем, что у вас уже есть. Игнорирование вопроса совместимости часто приводит к разочарованию и дополнительным расходам." },
+                { "subtitle": "Основы безопасности", "text": "Устройства умного дома подключены к интернету, поэтому безопасность должна быть в приоритете. Всегда меняйте пароли по умолчанию и регулярно обновляйте программное обеспечение устройств. Создание отдельной сети для умных устройств может снизить риски, отделив их от основной домашней сети. Эти простые шаги значительно повышают защищённость данных семьи." },
+                { "subtitle": "Заключение и дальнейшие шаги", "text": "Технологии умного дома способны существенно повысить комфорт повседневной жизни при правильном планировании. Начиная с малого и уделяя внимание совместимости и безопасности, можно построить надёжную и полезную систему. Со временем стоит пересматривать свои потребности и добавлять новые устройства по мере необходимости. Таким образом умный дом станет не обузой, а настоящим помощником." }
+              ]
+            },
+            "en": {
+              "title": "Smart Home Devices: Where to Begin",
+              "intro": "Smart home technology has become far more accessible and easier to set up in recent years. From lighting to thermostats, these devices can bring convenience and savings to everyday life. In this article, we look at how to approach building a smart home the right way.",
+              "sections": [
+                { "subtitle": "Where to Start", "text": "When building a smart home, it's best to start with one or two devices rather than overhauling the entire house at once. Many users prefer to begin with smart bulbs or plugs, since they are affordable and easy to install. This allows you to get comfortable with the app and how the system works without a major investment. Once you've gained some experience, you can gradually expand the setup." },
+                { "subtitle": "Why Compatibility Matters", "text": "When choosing smart devices, it's important to check which platforms and ecosystems they work with. Some devices only function with specific apps or voice assistants, while others support a wider range of systems. Before buying, it's worth checking whether a device will work with what you already own. Overlooking compatibility often leads to frustration and unnecessary extra spending." },
+                { "subtitle": "Basic Security Principles", "text": "Smart home devices are connected to the internet, so security should be a top priority. Always change default passwords and keep device software updated regularly. Setting up a separate network for smart devices can reduce risk by keeping them apart from your main home network. These simple steps significantly improve the protection of your household's data." },
+                { "subtitle": "Conclusion and Next Steps", "text": "Smart home technology can meaningfully improve everyday comfort when planned thoughtfully. By starting small and paying attention to compatibility and security, you can build a reliable and genuinely useful system. Over time, it's worth revisiting your needs and adding new devices as necessary. Done right, a smart home becomes a helpful companion rather than a burden." }
+              ]
+            }
+          }
+        },
+        {
+          "slug": "choosing-a-laptop-for-everyday-use",
+          "content": {
+            "hy": {
+              "title": "Ինչպես ընտրել նոութբուք ամենօրյա օգտագործման համար",
+              "intro": "Նոութբուք ընտրելը կարող է դժվար խնդիր թվալ՝ հաշվի առնելով շուկայում առկա տարբերակների մեծ քանակը։ Սակայն եթե հստակեցնենք իրական կարիքները, ընտրությունն ավելի պարզ կդառնա։ Այս հոդվածում կներկայացնենք հիմնական գործոնները, որոնց արժե ուշադրություն դարձնել։",
+              "sections": [
+                { "subtitle": "Որոշեք ձեր հիմնական նպատակը", "text": "Նախքան մոդելներ համեմատելը, կարևոր է հասկանալ, թե ինչի համար է նախատեսված նոութբուքը։ Փաստաթղթերի հետ աշխատելու, ինտերնետ դիտարկելու և տեսանյութեր դիտելու համար բավական է համեստ տեխնիկական բնութագրերով սարք։ Եթե նախատեսվում են ավելի ծանր առաջադրանքներ, ինչպիսիք են խմբագրումը կամ ծրագրավորումը, անհրաժեշտ կլինի ավելի հզոր կոնֆիգուրացիա։ Այս հստակեցումը կխնայի ժամանակ և գումար։" },
+                { "subtitle": "Մարտկոցի տևողությունը և շարժունակությունը", "text": "Եթե նոութբուքը հաճախ կրում եք ձեզ հետ, մարտկոցի տևողությունը դառնում է առանցքային գործոն։ Արժե ուշադրություն դարձնել նաև քաշին ու չափսերին, հատկապես եթե հաճախ ճանապարհորդում եք։ Որոշ թեթև մոդելներ առաջարկում են տպավորիչ մարտկոցի ժամեր՝ առանց կատարողականից էապես զիջելու։ Այս հավասարակշռությունը հատկապես կարևոր է ուսանողների և հեռահար աշխատողների համար։" },
+                { "subtitle": "Պահեստային տարածք և հիշողություն", "text": "Կատարողականի և հարմարավետության տեսանկյունից կարևոր են նաև օպերատիվ հիշողության ծավալը և պահեստի տեսակը։ SSD կրիչները զգալիորեն ավելի արագ են աշխատում, քան ավանդական կոշտ սկավառակները, ինչը նկատելիորեն արագացնում է համակարգի աշխատանքը։ Բավարար օպերատիվ հիշողությունը թույլ է տալիս միաժամանակ բացել մի քանի հավելվածներ՝ առանց դանդաղման։ Այս երկու գործոնները հաճախ ավելի կարևոր են, քան պրոցեսորի ճշգրիտ մոդելը։" },
+                { "subtitle": "Վերջնական որոշում կայացնելը", "text": "Երբ հստակ են նպատակը, բյուջեն և գերակայությունները, ընտրությունը զգալիորեն հեշտանում է։ Օգտակար է համեմատել մի քանի մոդելներ՝ ըստ համանման բնութագրերի, քան կենտրոնանալ միայն գնի կամ նշանի վրա։ Վերանայումներ կարդալը և փորձագետների կարծիքները դիտելը կարող են լրացուցիչ հստակություն բերել։ Ի վերջո, լավագույն նոութբուքը նա է, որը լավագույնս համապատասխանում է ձեր առօրյա կարիքներին։" }
+              ]
+            },
+            "ru": {
+              "title": "Как выбрать ноутбук для повседневного использования",
+              "intro": "Выбор ноутбука может показаться сложной задачей из-за огромного количества вариантов на рынке. Но если чётко определить реальные потребности, выбор становится намного проще. В этой статье мы рассмотрим ключевые факторы, на которые стоит обратить внимание.",
+              "sections": [
+                { "subtitle": "Определите основную цель", "text": "Прежде чем сравнивать модели, важно понять, для чего именно нужен ноутбук. Для работы с документами, просмотра интернета и видео вполне достаточно устройства со скромными характеристиками. Если планируются более требовательные задачи, такие как монтаж видео или программирование, понадобится более мощная конфигурация. Такое уточнение сэкономит и время, и деньги." },
+                { "subtitle": "Время автономной работы и мобильность", "text": "Если вы часто берёте ноутбук с собой, время автономной работы становится ключевым фактором. Стоит обратить внимание и на вес, и на габариты устройства, особенно если вы часто путешествуете. Некоторые лёгкие модели предлагают впечатляющее время работы от батареи без заметных потерь в производительности. Этот баланс особенно важен для студентов и удалённых сотрудников." },
+                { "subtitle": "Объём памяти и тип накопителя", "text": "С точки зрения производительности и удобства важны также объём оперативной памяти и тип накопителя. SSD-накопители работают значительно быстрее традиционных жёстких дисков, что заметно ускоряет работу всей системы. Достаточный объём оперативной памяти позволяет одновременно держать открытыми несколько приложений без подтормаживаний. Эти два фактора зачастую важнее, чем точная модель процессора." },
+                { "subtitle": "Как принять окончательное решение", "text": "Когда цель, бюджет и приоритеты определены, выбор становится значительно проще. Полезно сравнивать несколько моделей по схожим характеристикам, а не ориентироваться только на цену или бренд. Чтение отзывов и мнений экспертов может добавить дополнительную ясность. В конечном счёте лучший ноутбук — это тот, что лучше всего соответствует вашим повседневным потребностям." }
+              ]
+            },
+            "en": {
+              "title": "How to Choose a Laptop for Everyday Use",
+              "intro": "Choosing a laptop can feel overwhelming given the sheer number of options on the market. But once real needs are clearly defined, the decision becomes much simpler. In this article, we cover the key factors worth paying attention to.",
+              "sections": [
+                { "subtitle": "Define Your Main Purpose", "text": "Before comparing models, it's important to understand what the laptop will actually be used for. For document work, browsing, and video streaming, a modestly specced device is usually enough. If heavier tasks like video editing or programming are planned, a more powerful configuration will be needed. Clarifying this upfront saves both time and money." },
+                { "subtitle": "Battery Life and Portability", "text": "If you carry your laptop around often, battery life becomes a key factor. Weight and size are also worth considering, especially if you travel frequently. Some lightweight models offer impressive battery life without sacrificing much performance. This balance matters especially for students and remote workers." },
+                { "subtitle": "Storage and Memory", "text": "From a performance and comfort standpoint, RAM capacity and storage type also matter a great deal. SSDs run significantly faster than traditional hard drives, noticeably speeding up overall system responsiveness. Sufficient RAM allows you to keep several applications open at once without slowdowns. These two factors are often more important than the exact processor model." },
+                { "subtitle": "Making the Final Decision", "text": "Once your purpose, budget, and priorities are clear, choosing becomes much easier. It helps to compare a few models with similar specifications rather than focusing solely on price or brand. Reading reviews and expert opinions can add further clarity. Ultimately, the best laptop is the one that best fits your everyday needs." }
+              ]
+            }
+          }
+        },
+        {
+          "slug": "understanding-cloud-storage-basics",
+          "content": {
+            "hy": {
+              "title": "Ամպային պահեստավորման հիմունքները",
+              "intro": "Ամպային պահեստավորումը դարձել է առօրյա կյանքի անբաժանելի մասը՝ լուսանկարներից մինչև աշխատանքային փաստաթղթեր։ Այն թույլ է տալիս մուտք ունենալ տվյալներին ցանկացած վայրից՝ պարզապես ինտերնետ կապի առկայության դեպքում։ Այս հոդվածում կբացատրենք, թե ինչպես է դա աշխատում և ինչի վրա արժե ուշադրություն դարձնել։",
+              "sections": [
+                { "subtitle": "Ինչ է ամպային պահեստավորումը", "text": "Ամպային պահեստավորումը թույլ է տալիս ֆայլերը պահել հեռավոր սերվերների վրա՝ տեղային սարքի փոխարեն։ Սա նշանակում է, որ տվյալները հասանելի են մի քանի սարքերից՝ հեռախոսից, պլանշետից կամ համակարգչից։ Ծառայություն մատուցողը պատասխանատու է ենթակառուցվածքի պահպանման և անվտանգության համար։ Օգտատերը պարզապես վճարում է օգտագործված տարածքի և ծառայությունների դիմաց։" },
+                { "subtitle": "Առավելությունները առօրյա կյանքում", "text": "Ամպային պահեստավորման հիմնական առավելությունն այն է, որ տվյալները չեն կորչում սարքի վնասվելու կամ կորցնելու դեպքում։ Ֆայլերի կիսվելը ընկերների և գործընկերների հետ դառնում է ավելի պարզ ու արագ։ Շատ ծառայություններ առաջարկում են ավտոմատ համաժամացում, ինչը խնայում է ժամանակ և նվազեցնում սխալների հավանականությունը։ Սա հատկապես օգտակար է նրանց համար, ովքեր աշխատում են մի քանի սարքերից։" },
+                { "subtitle": "Անվտանգության նկատառումներ", "text": "Թեև ամպային ծառայությունները ունեն զգալի անվտանգության միջոցներ, օգտատերերը նույնպես պետք է ձեռնարկեն նախազգուշական քայլեր։ Ուժեղ, եզակի գաղտնաբառերի օգտագործումը և երկփուլ ստուգման միացումը նվազեցնում են չարտոնված մուտքի ռիսկը։ Կարևոր է նաև պարբերաբար վերանայել, թե որ հավելվածներն ունեն մուտք դեպի ձեր հաշիվը։ Զգայուն տվյալները ավելորդ տեղերում չպահելը լրացուցիչ պաշտպանություն է ապահովում։" },
+                { "subtitle": "Ինչպես ընտրել ճիշտ լուծումը", "text": "Ամպային ծառայություն ընտրելիս արժե հաշվի առնել տրամադրվող անվճար տարածքի ծավալը, գինը և համատեղելիությունը ձեր օգտագործած այլ գործիքների հետ։ Կարևոր է նաև ստուգել, թե ինչպես է ծառայությունը վարվում տվյալների հետ՝ գաղտնիության քաղաքականության տեսանկյունից։ Ընտրելով հուսալի և հասկանալի ծառայություն՝ կարելի է ապահովել տվյալների երկարաժամկետ անվտանգ պահպանումը։ Ի վերջո, ամպային պահեստավորումը դառնում է արժեքավոր գործիք միայն գիտակցված օգտագործման դեպքում։" }
+              ]
+            },
+            "ru": {
+              "title": "Основы облачного хранения данных",
+              "intro": "Облачное хранение стало неотъемлемой частью повседневной жизни — от фотографий до рабочих документов. Оно позволяет получать доступ к данным из любого места при наличии интернет-соединения. В этой статье мы объясним, как это работает и на что стоит обратить внимание.",
+              "sections": [
+                { "subtitle": "Что такое облачное хранение", "text": "Облачное хранение позволяет хранить файлы на удалённых серверах вместо локального устройства. Это означает, что данные доступны с нескольких устройств — телефона, планшета или компьютера. Поставщик услуги отвечает за обслуживание инфраструктуры и обеспечение безопасности. Пользователь же просто платит за использованный объём и предоставляемые функции." },
+                { "subtitle": "Преимущества в повседневной жизни", "text": "Главное преимущество облачного хранения в том, что данные не теряются при повреждении или утере устройства. Делиться файлами с друзьями и коллегами становится проще и быстрее. Многие сервисы предлагают автоматическую синхронизацию, что экономит время и снижает вероятность ошибок. Это особенно полезно тем, кто работает сразу с нескольких устройств." },
+                { "subtitle": "Вопросы безопасности", "text": "Хотя облачные сервисы применяют серьёзные меры защиты, пользователям тоже стоит принимать меры предосторожности. Использование надёжных уникальных паролей и включение двухфакторной аутентификации снижает риск несанкционированного доступа. Важно также периодически проверять, какие приложения имеют доступ к вашей учётной записи. Хранение особо чувствительных данных в ограниченном числе мест обеспечивает дополнительную защиту." },
+                { "subtitle": "Как выбрать подходящее решение", "text": "При выборе облачного сервиса стоит учитывать объём бесплатного пространства, стоимость и совместимость с другими используемыми инструментами. Важно также проверить, как сервис обращается с данными с точки зрения политики конфиденциальности. Выбрав надёжный и понятный сервис, можно обеспечить долгосрочную безопасность хранения данных. В конечном итоге облачное хранение становится по-настоящему ценным инструментом только при осознанном использовании." }
+              ]
+            },
+            "en": {
+              "title": "Understanding Cloud Storage Basics",
+              "intro": "Cloud storage has become an essential part of everyday life, from photos to work documents. It allows access to data from anywhere, as long as there's an internet connection. In this article, we explain how it works and what's worth paying attention to.",
+              "sections": [
+                { "subtitle": "What Cloud Storage Actually Is", "text": "Cloud storage lets you keep files on remote servers instead of a local device. This means your data is accessible from multiple devices — a phone, tablet, or computer. The service provider is responsible for maintaining the infrastructure and ensuring security. The user simply pays for the storage space and features they use." },
+                { "subtitle": "Everyday Benefits", "text": "The main advantage of cloud storage is that data isn't lost if a device is damaged or misplaced. Sharing files with friends and colleagues becomes faster and simpler. Many services offer automatic syncing, which saves time and reduces the chance of errors. This is especially useful for anyone working across several devices." },
+                { "subtitle": "Security Considerations", "text": "While cloud services apply significant protective measures, users should also take their own precautions. Using strong, unique passwords and enabling two-factor authentication reduces the risk of unauthorized access. It's also important to periodically review which apps have access to your account. Keeping especially sensitive data in a limited number of places adds an extra layer of protection." },
+                { "subtitle": "Choosing the Right Solution", "text": "When choosing a cloud service, consider the free storage offered, the cost, and compatibility with the other tools you use. It's also worth checking how the service handles data from a privacy policy standpoint. Choosing a reliable, transparent service helps ensure the long-term safety of your data. Ultimately, cloud storage becomes a truly valuable tool only with mindful, informed use." }
+              ]
+            }
+          }
+        }
+      ]
+    },
+    {
+      "slug": "health-wellness",
+      "translations": {
+        "hy": { "name": "Առողջություն և Բարեկեցություն" },
+        "ru": { "name": "Здоровье и благополучие" },
+        "en": { "name": "Health & Wellness" }
+      },
+      "articles": [
+        {
+          "slug": "building-a-sustainable-morning-routine",
+          "content": {
+            "hy": {
+              "title": "Կայուն առավոտյան սովորույթ ստեղծելու ուղիները",
+              "intro": "Առավոտյան առաջին րոպեները հաճախ են որոշում, թե ինչպես կանցնի ողջ օրը։ Լավ մտածված առավոտյան սովորույթը կարող է նվազեցնել սթրեսը և բարձրացնել էներգիայի մակարդակը։ Այս հոդվածում կներկայացնենք, թե ինչպես կառուցել սովորույթ, որը իրատեսորեն կպահպանվի ժամանակի ընթացքում։",
+              "sections": [
+                { "subtitle": "Սկսեք փոքր քայլերից", "text": "Մեծ փոփոխություններ միանգամից ներդնելու փորձը հաճախ հանգեցնում է հրաժարման մի քանի օր հետո։ Ավելի արդյունավետ է ընտրել մեկ կամ երկու պարզ գործողություն, օրինակ՝ մեկ բաժակ ջուր խմել արթնանալուց հետո։ Փոքր, հասանելի քայլերը ավելի հեշտ են վերածվում երկարաժամկետ սովորության։ Հաջողության զգացումը, որը բերում են այս փոքր հաղթանակները, մոտիվացիա է ստեղծում շարունակելու համար։" },
+                { "subtitle": "Կառուցվածք, բայց ոչ կոշտություն", "text": "Օգտակար է ունենալ ընդհանուր հաջորդականություն, սակայն կարևոր է թողնել ճկունության տեղ։ Օրինակ, եթե առավոտյան վարժանքների ժամանակ չի հերիքում, կարելի է այն փոխարինել կարճ ձգվածքով։ Չափազանց կոշտ ժամանակացույցը հաճախ դառնում է լրացուցիչ սթրեսի աղբյուր, հատկապես անկանխատեսելի օրերին։ Ճկուն մոտեցումը թույլ է տալիս սովորույթը պահպանել նույնիսկ դժվարությունների դեպքում։" },
+                { "subtitle": "Էկրանից հեռու մնալու արժեքը", "text": "Հեռախոսը ստուգելը արթնանալուց անմիջապես հետո կարող է արագացնել մտքի անհանգստությունը և շեղել ուշադրությունը։ Առավոտյան առաջին րոպեները էկրանից հեռու անցկացնելը թույլ է տալիս ավելի հանգիստ մտնել օրվա մեջ։ Այս ընթացքում կարելի է կենտրոնանալ շնչառության, պլանավորման կամ պարզապես լռության վրա։ Ժամանակի ընթացքում այս փոքր սովորույթը կարող է նշանակալի ազդեցություն ունենալ ընդհանուր տրամադրության վրա։" },
+                { "subtitle": "Ինչպես պահպանել սովորույթը երկարաժամկետ", "text": "Սովորույթների կայունությունը հաճախ կախված է ոչ թե կատարելությունից, այլ հետևողականությունից։ Եթե մեկ օր բաց թողնվի, արժե պարզապես շարունակել հաջորդ օրը՝ առանց ինքնախարազանման։ Առաջընթացը հետևելը, անգամ պարզ նշումների միջոցով, կարող է օգնել պահպանել մոտիվացիան։ Ի վերջո, լավագույն առավոտյան սովորույթը նա է, որը իրատեսորեն տեղավորվում է ձեր իրական կյանքի ռիթմի մեջ։" }
+              ]
+            },
+            "ru": {
+              "title": "Как создать устойчивый утренний ритуал",
+              "intro": "Первые минуты утра часто определяют, как пройдёт весь день. Продуманный утренний ритуал способен снизить уровень стресса и повысить энергию. В этой статье мы расскажем, как выстроить привычку, которая реально сохранится надолго.",
+              "sections": [
+                { "subtitle": "Начинайте с малого", "text": "Попытка внедрить сразу множество крупных изменений часто заканчивается отказом от них через несколько дней. Гораздо эффективнее выбрать одно-два простых действия, например выпивать стакан воды сразу после пробуждения. Маленькие, доступные шаги легче превращаются в долгосрочную привычку. Чувство успеха от этих небольших побед создаёт мотивацию продолжать." },
+                { "subtitle": "Структура, но не жёсткость", "text": "Полезно иметь общую последовательность действий, но важно оставлять место для гибкости. Например, если на утреннюю зарядку не хватает времени, её можно заменить короткой растяжкой. Слишком жёсткий график часто становится источником дополнительного стресса, особенно в непредсказуемые дни. Гибкий подход позволяет сохранять привычку даже в сложные периоды." },
+                { "subtitle": "Ценность времени без экрана", "text": "Проверка телефона сразу после пробуждения может усилить тревожность и рассеять внимание. Проведение первых минут утра без экрана помогает спокойнее войти в день. В это время можно сосредоточиться на дыхании, планировании или просто тишине. Со временем эта небольшая привычка способна заметно повлиять на общее настроение." },
+                { "subtitle": "Как сохранить привычку надолго", "text": "Устойчивость привычек чаще зависит не от идеальности выполнения, а от последовательности. Если один день был пропущен, стоит просто продолжить на следующий, без самокритики. Отслеживание прогресса, даже с помощью простых отметок, помогает сохранять мотивацию. В конечном счёте лучший утренний ритуал — тот, что реально вписывается в ритм вашей жизни." }
+              ]
+            },
+            "en": {
+              "title": "Building a Morning Routine That Actually Lasts",
+              "intro": "The first few minutes of the morning often set the tone for the entire day. A thoughtfully designed morning routine can reduce stress and boost energy levels. In this article, we explore how to build a routine that realistically holds up over time.",
+              "sections": [
+                { "subtitle": "Start With Small Steps", "text": "Trying to introduce several big changes at once often leads to abandoning them within a few days. It's far more effective to pick one or two simple actions, such as drinking a glass of water right after waking up. Small, accessible steps are easier to turn into lasting habits. The sense of success from these small wins builds motivation to keep going." },
+                { "subtitle": "Structure Without Rigidity", "text": "It helps to have a general sequence of actions, but it's important to leave room for flexibility. For example, if there isn't time for a full morning workout, a short stretch can take its place. An overly rigid schedule often becomes a source of extra stress, especially on unpredictable days. A flexible approach allows the routine to survive even difficult stretches." },
+                { "subtitle": "The Value of Screen-Free Time", "text": "Checking your phone immediately after waking can heighten anxiety and scatter your focus. Spending the first few minutes of the morning away from screens helps you ease into the day more calmly. This time can be used for breathing, planning, or simply quiet reflection. Over time, this small habit can meaningfully shape your overall mood." },
+                { "subtitle": "Making the Habit Last", "text": "Lasting habits tend to depend less on perfect execution and more on consistency. If a day is missed, it's best to simply continue the next day without self-criticism. Tracking progress, even with simple notes, can help sustain motivation. Ultimately, the best morning routine is the one that realistically fits the rhythm of your actual life." }
+              ]
+            }
+          }
+        },
+        {
+          "slug": "understanding-sleep-quality",
+          "content": {
+            "hy": {
+              "title": "Քնի որակը հասկանալու ուղիները",
+              "intro": "Քունը հաճախ դիտարկվում է որպես ժամանակի կորուստ, մինչդեռ այն առողջության հիմնական հենասյուներից մեկն է։ Քնի տևողությունից բացի, կարևոր է նաև դրա որակը։ Այս հոդվածում կքննարկենք, թե ինչն է ազդում քնի որակի վրա և ինչպես այն բարելավել։",
+              "sections": [
+                { "subtitle": "Ինչ է նշանակում լավ քունը", "text": "Լավ քունը ոչ միայն ժամերի քանակն է, այլև անընդմեջ և խորը մնալու ունակությունը։ Հաճախակի արթնացումները, նույնիսկ կարճատև, կարող են նվազեցնել քնի վերականգնող ազդեցությունը։ Քնի տարբեր փուլերը կատարում են տարբեր գործառույթներ՝ ֆիզիկական վերականգնումից մինչև հիշողության ամրապնդում։ Այս պատճառով որակը հաճախ ավելի կարևոր է, քան պարզապես անկողնում անցկացրած ժամանակը։" },
+                { "subtitle": "Միջավայրի դերը", "text": "Ննջասենյակի ջերմաստիճանը, լուսավորությունը և աղմուկի մակարդակը զգալիորեն ազդում են քնի որակի վրա։ Մթնեցված և զով սենյակը սովորաբար ավելի նպաստավոր է խոր քնի համար։ Էկրանների լույսը քնելուց առաջ կարող է խանգարել մարմնի բնական ազդանշաններին՝ քնելու ժամանակը ճանաչելու համար։ Պարզ փոփոխություններ, ինչպիսիք են վարագույրների փակումը կամ լույսի մեղմացումը, կարող են էական տարբերություն ստեղծել։" },
+                { "subtitle": "Առօրյա սովորությունների ազդեցությունը", "text": "Կոֆեինի և ծանր սննդի օգտագործումը երեկոյան ուշ ժամերին կարող է բացասաբար ազդել քնի վրա։ Կանոնավոր ժամանակացույցով քնելն ու արթնանալը օգնում է մարմնի ներքին ժամացույցին աշխատել ավելի արդյունավետ։ Ֆիզիկական ակտիվությունը ցերեկային ժամերին նույնպես նպաստում է ավելի խոր քնի։ Այս փոքր, հետևողական սովորությունները ժամանակի ընթացքում կարող են զգալիորեն բարելավել ընդհանուր ինքնազգացողությունը։" },
+                { "subtitle": "Երբ արժե ուշադրություն դարձնել", "text": "Եթե քնի դժվարությունները շարունակվում են երկար ժամանակ և ազդում են ամենօրյա գործունեության վրա, արժե խորհրդակցել մասնագետի հետ։ Ինքնուրույն փորձերը կարող են օգնել, բայց դրանք միշտ չէ, որ բավարար են խորքային խնդիրների դեպքում։ Կարևոր է լսել սեփական մարմնի ազդանշանները և չանտեսել կրկնվող հոգնածությունը։ Քնի որակին ուշադրություն դարձնելը երկարաժամկետ ներդրում է ընդհանուր բարեկեցության մեջ։" }
+              ]
+            },
+            "ru": {
+              "title": "Как понять, что такое качественный сон",
+              "intro": "Сон часто воспринимают как потерянное время, тогда как на самом деле он — одна из главных опор здоровья. Помимо продолжительности сна, важно и его качество. В этой статье мы рассмотрим, что влияет на качество сна и как его улучшить.",
+              "sections": [
+                { "subtitle": "Что значит «хороший сон»", "text": "Хороший сон — это не только количество часов, но и способность оставаться непрерывным и глубоким. Частые пробуждения, даже кратковременные, могут снижать восстанавливающий эффект сна. Разные фазы сна выполняют разные функции — от физического восстановления до закрепления памяти. Поэтому качество сна часто важнее, чем просто время, проведённое в постели." },
+                { "subtitle": "Роль окружающей обстановки", "text": "Температура в спальне, освещение и уровень шума заметно влияют на качество сна. Затемнённая и прохладная комната обычно более благоприятна для глубокого сна. Свет от экранов перед сном может мешать естественным сигналам организма о наступлении времени отдыха. Простые изменения, такие как задёргивание штор или приглушение света, способны дать заметную разницу." },
+                { "subtitle": "Влияние повседневных привычек", "text": "Употребление кофеина и тяжёлой пищи поздним вечером может негативно сказываться на сне. Соблюдение регулярного графика сна и пробуждения помогает внутренним биологическим часам работать более эффективно. Физическая активность в течение дня также способствует более глубокому сну. Эти небольшие, но последовательные привычки со временем могут значительно улучшить общее самочувствие." },
+                { "subtitle": "Когда стоит обратить внимание", "text": "Если трудности со сном сохраняются долгое время и влияют на повседневную деятельность, стоит обратиться к специалисту. Самостоятельные попытки могут помочь, но не всегда достаточны при более глубоких проблемах. Важно прислушиваться к сигналам собственного организма и не игнорировать повторяющуюся усталость. Внимание к качеству сна — это долгосрочный вклад в общее благополучие." }
+              ]
+            },
+            "en": {
+              "title": "Understanding What Makes Sleep Quality Matter",
+              "intro": "Sleep is often treated as wasted time, when in fact it's one of the key pillars of health. Beyond duration, the quality of sleep matters just as much. In this article, we look at what affects sleep quality and how to improve it.",
+              "sections": [
+                { "subtitle": "What Good Sleep Actually Means", "text": "Good sleep isn't just about hours logged, but about staying uninterrupted and reaching deep stages. Frequent awakenings, even brief ones, can reduce how restorative sleep feels. Different sleep stages serve different functions, from physical recovery to memory consolidation. That's why quality often matters more than simple time spent in bed." },
+                { "subtitle": "The Role of Your Environment", "text": "Bedroom temperature, lighting, and noise levels noticeably affect sleep quality. A dark, cool room is typically more favorable for deep sleep. Screen light before bed can interfere with the body's natural signals about when it's time to rest. Simple changes, like closing curtains or dimming lights, can make a meaningful difference." },
+                { "subtitle": "How Daily Habits Play a Role", "text": "Consuming caffeine or heavy meals late in the evening can negatively affect sleep. Keeping a consistent sleep and wake schedule helps the body's internal clock work more efficiently. Physical activity during the day also supports deeper sleep at night. These small, consistent habits can meaningfully improve overall well-being over time." },
+                { "subtitle": "When It's Worth Paying Attention", "text": "If sleep difficulties persist over a long period and affect daily functioning, it's worth consulting a specialist. Self-directed efforts can help, but they aren't always enough for deeper underlying issues. It's important to listen to your body's signals and not dismiss recurring fatigue. Paying attention to sleep quality is a long-term investment in overall well-being." }
+              ]
+            }
+          }
+        },
+        {
+          "slug": "nutrition-basics-for-busy-people",
+          "content": {
+            "hy": {
+              "title": "Սննդակարգի հիմունքները զբաղված մարդկանց համար",
+              "intro": "Զբաղված ժամանակացույցով մարդկանց համար հավասարակշռված սնունդ ապահովելը հաճախ թվում է բարդ գործ։ Սակայն մի քանի պարզ սկզբունքների հետևելով, հնարավոր է պահպանել առողջ սովորություններ նույնիսկ կարճ ժամանակով։ Այս հոդվածում կներկայացնենք գործնական մոտեցումներ, որոնք հեշտ է ներառել ամենօրյա կյանքում։",
+              "sections": [
+                { "subtitle": "Պլանավորման կարևորությունը", "text": "Շաբաթվա կերակուրների մասին նախապես մտածելը կարող է զգալիորեն կրճատել ամենօրյա որոշումների բեռը։ Նույնիսկ ընդհանուր ցանկ կազմելը՝ առանց մանրամասն բաղադրատոմսերի, կարող է օգնել խուսափել վերջին պահի անառողջ ընտրություններից։ Պատրաստված բաղադրիչների պահեստը նպաստում է ավելի արագ և հավասարակշռված կերակուրների պատրաստմանը։ Պլանավորումը նաև օգնում է խնայել գումար՝ նվազեցնելով անհարկի գնումները։" },
+                { "subtitle": "Հավասարակշռված ափսեի սկզբունքը", "text": "Մեկ պարզ մոտեցում է ափսեն բաժանել մասերի՝ կենտրոնանալով բանջարեղենի, սպիտակուցի և ամբողջական հացահատիկների վրա։ Այս մոտեցումը չի պահանջում ճշգրիտ հաշվարկներ կամ խիստ կանոններ՝ պահպանելով ճկունություն։ Բազմազանությունը ապահովում է, որ օրգանիզմը ստանում է անհրաժեշտ սննդանյութերի լայն շրջանակ։ Ժամանակի ընթացքում այս մոտեցումը դառնում է բնական սովորություն՝ առանց մշտական գիտակցված ջանքի։" },
+                { "subtitle": "Արագ և առողջ տարբերակներ", "text": "Պատրաստ կիսաֆաբրիկատների փոխարեն կարելի է ունենալ պարզ, արագ պատրաստվող բաղադրատոմսերի փոքր ցանկ։ Նախապես կտրված բանջարեղենը կամ խաշած հացահատիկը կարող են խնայել զգալի ժամանակ պատրաստման ընթացքում։ Խելացի խորտիկների ընտրությունը, ինչպիսիք են ընկույզները կամ մրգերը, նույնպես օգնում են խուսափել ավելորդ սովածությունից։ Այս փոքր ռազմավարությունները միասին կազմում են կայուն համակարգ։" },
+                { "subtitle": "Իրատեսական ակնկալիքներ", "text": "Կատարելության ձգտումը հաճախ հանգեցնում է հիասթափության և ամբողջական հրաժարման սովորություններից։ Ավելի օգտակար է ընդունել, որ որոշ օրեր կլինեն ավելի հավասարակշռված, քան մյուսները։ Հետևողականությունը ժամանակի ընթացքում ավելի կարևոր է, քան ամեն օրվա կատարյալ ընտրությունները։ Այս մոտեցումը թույլ է տալիս պահպանել առողջ սովորությունները երկարաժամկետ՝ առանց ավելորդ ճնշման։" }
+              ]
+            },
+            "ru": {
+              "title": "Основы питания для занятых людей",
+              "intro": "Для людей с плотным графиком сбалансированное питание часто кажется сложной задачей. Но следуя нескольким простым принципам, можно поддерживать здоровые привычки даже при нехватке времени. В этой статье мы представим практичные подходы, которые легко внедрить в повседневную жизнь.",
+              "sections": [
+                { "subtitle": "Важность планирования", "text": "Заблаговременное продумывание питания на неделю способно значительно снизить нагрузку от ежедневных решений. Даже общий список продуктов, без детальных рецептов, помогает избежать неудачных решений в последний момент. Запас заранее подготовленных ингредиентов способствует более быстрому и сбалансированному приготовлению блюд. Планирование также помогает экономить деньги за счёт снижения лишних покупок." },
+                { "subtitle": "Принцип сбалансированной тарелки", "text": "Один простой подход — делить тарелку на части, уделяя внимание овощам, белку и цельным злакам. Этот подход не требует точных расчётов или строгих правил, сохраняя гибкость. Разнообразие обеспечивает поступление в организм широкого спектра необходимых питательных веществ. Со временем такой подход становится естественной привычкой без постоянных сознательных усилий." },
+                { "subtitle": "Быстрые и полезные варианты", "text": "Вместо готовых полуфабрикатов можно иметь небольшой список простых и быстрых рецептов. Заранее нарезанные овощи или отваренные злаки могут значительно сэкономить время на готовку. Разумный выбор перекусов, таких как орехи или фрукты, также помогает избежать сильного голода. Эти небольшие стратегии вместе образуют устойчивую систему." },
+                { "subtitle": "Реалистичные ожидания", "text": "Стремление к идеальному питанию часто приводит к разочарованию и полному отказу от привычек. Гораздо полезнее принять, что одни дни будут более сбалансированными, чем другие. Последовательность со временем важнее, чем идеальный выбор каждый день. Такой подход позволяет сохранять здоровые привычки в долгосрочной перспективе без лишнего давления." }
+              ]
+            },
+            "en": {
+              "title": "Nutrition Basics for People With Busy Schedules",
+              "intro": "For people with packed schedules, eating a balanced diet often feels like a complicated task. But by following a few simple principles, it's possible to maintain healthy habits even when time is short. In this article, we share practical approaches that are easy to fit into daily life.",
+              "sections": [
+                { "subtitle": "The Importance of Planning Ahead", "text": "Thinking ahead about meals for the week can significantly reduce the burden of daily decision-making. Even a general grocery list, without detailed recipes, can help avoid unhealthy last-minute choices. Having a stock of prepped ingredients makes it easier to put together quick, balanced meals. Planning also helps save money by reducing unnecessary purchases." },
+                { "subtitle": "The Balanced Plate Principle", "text": "One simple approach is to divide a plate into sections, focusing on vegetables, protein, and whole grains. This approach doesn't require precise calculations or strict rules, keeping things flexible. Variety ensures the body gets a wide range of necessary nutrients. Over time, this approach becomes a natural habit rather than a constant conscious effort." },
+                { "subtitle": "Quick and Healthy Options", "text": "Instead of relying on pre-packaged convenience foods, it helps to keep a short list of simple, fast recipes on hand. Pre-chopped vegetables or pre-cooked grains can save considerable time during meal prep. Choosing smart snacks, like nuts or fruit, also helps avoid excessive hunger between meals. These small strategies combine to form a sustainable system." },
+                { "subtitle": "Setting Realistic Expectations", "text": "Striving for perfection often leads to frustration and abandoning healthy habits altogether. It's far more useful to accept that some days will be more balanced than others. Consistency over time matters more than making perfect choices every single day. This mindset makes it possible to sustain healthy habits long term without unnecessary pressure." }
+              ]
+            }
+          }
+        }
+      ]
+    },
+    {
+      "slug": "travel",
+      "translations": {
+        "hy": { "name": "Ճանապարհորդություն" },
+        "ru": { "name": "Путешествия" },
+        "en": { "name": "Travel" }
+      },
+      "articles": [
+        {
+          "slug": "packing-smart-for-any-trip",
+          "content": {
+            "hy": {
+              "title": "Ինչպես խելացի կերպով հավաքել ճամպրուկը ցանկացած ուղևորության համար",
+              "intro": "Ճամպրուկ հավաքելը հաճախ ընկալվում է որպես վերջին պահի գործողություն, մինչդեռ դա կարող է լինել մտածված և արդյունավետ գործընթաց։ Ճիշտ մոտեցումը կարող է խնայել ժամանակ, տեղ և անհարկի սթրես։ Այս հոդվածում կներկայացնենք գործնական սկզբունքներ, որոնք օգտակար են ցանկացած տեսակի ուղևորության համար։",
+              "sections": [
+                { "subtitle": "Սկսեք ցանկով", "text": "Նախքան ինչ-որ բան ճամպրուկի մեջ դնելը, օգտակար է կազմել պարզ ցանկ՝ ըստ կատեգորիաների՝ հագուստ, հիգիենայի պարագաներ, էլեկտրոնիկա և փաստաթղթեր։ Սա օգնում է խուսափել կարևոր իրերի մոռացումից՝ վերջին պահին շտապելիս։ Ցանկը կարելի է վերաօգտագործել հետագա ուղևորությունների համար՝ հարմարեցնելով կոնկրետ նպատակակետին։ Այս պարզ քայլը զգալիորեն նվազեցնում է հավաքման ժամանակ առաջացող անհանգստությունը։" },
+                { "subtitle": "Տարածքի արդյունավետ օգտագործումը", "text": "Հագուստը գլորելով, այլ ոչ թե ծալելով, հաճախ հնարավոր է խնայել զգալի տեղ ճամպրուկում։ Փոքր կազմակերպիչ պայուսակները կարող են օգնել խմբավորել նմանատիպ իրերը և հեշտացնել դրանց գտնելը։ Ծանր իրերը, ինչպիսիք են կոշիկները, լավագույնս տեղադրվում են ճամպրուկի հատակին՝ հավասարակշռությունը պահպանելու համար։ Այս պարզ տեխնիկաները միասին կարող են զգալիորեն մեծացնել օգտագործելի տարածքը։" },
+                { "subtitle": "Անհրաժեշտ իրերի առաջնահերթությունը", "text": "Կարևոր է հստակ տարբերակել այն, ինչն իսկապես անհրաժեշտ է, այն ինչից, ինչը պարզապես «կարող է օգտակար լինել»։ Եղանակի և պլանավորված գործունեության վերաբերյալ նախնական ուսումնասիրությունը օգնում է խուսափել ավելորդ իրեր տանելուց։ Բազմաֆունկցիոնալ իրերը, որոնք կարող են ծառայել մի քանի նպատակի, հատկապես արժեքավոր են սահմանափակ տարածության պայմաններում։ Այս մոտեցումը թեթևացնում է ճամպրուկը և հեշտացնում ուղևորությունը։" },
+                { "subtitle": "Վերջին ստուգումը մեկնելուց առաջ", "text": "Մեկնելուց անմիջապես առաջ օգտակար է արագ վերանայել կարևոր փաստաթղթերը, ինչպիսիք են անձնագիրը և տոմսերը։ Լիցքավորիչներն ու հարմարանքները առանձին տեղում պահելը հեշտացնում է դրանց արագ գտնելը անհրաժեշտության դեպքում։ Լավ է նաև թողնել որոշակի ազատ տարածք ճամպրուկում՝ ուղևորության ընթացքում ձեռք բերված իրերի համար։ Այս վերջնական քայլերը օգնում են սկսել ուղևորությունը հանգիստ և վստահ։" }
+              ]
+            },
+            "ru": {
+              "title": "Как разумно собрать чемодан для любой поездки",
+              "intro": "Сборы в поездку часто воспринимаются как дело последней минуты, хотя на самом деле это может быть продуманным и эффективным процессом. Правильный подход способен сэкономить время, место в чемодане и избавить от лишнего стресса. В этой статье мы делимся практичными принципами, полезными для любых путешествий.",
+              "sections": [
+                { "subtitle": "Начните со списка", "text": "Перед тем как что-либо складывать, полезно составить простой список по категориям: одежда, предметы гигиены, электроника и документы. Это помогает избежать забытых важных вещей в суете последних минут. Список можно использовать повторно для будущих поездок, адаптируя его под конкретное направление. Этот простой шаг значительно снижает тревожность, связанную со сборами." },
+                { "subtitle": "Эффективное использование пространства", "text": "Скручивая одежду вместо складывания, часто можно сэкономить значительное место в чемодане. Небольшие органайзеры помогают сгруппировать похожие вещи и облегчают их поиск. Тяжёлые предметы, такие как обувь, лучше класть на дно чемодана для сохранения баланса. Эти простые приёмы вместе значительно увеличивают полезное пространство." },
+                { "subtitle": "Расстановка приоритетов среди вещей", "text": "Важно чётко различать действительно необходимое и то, что просто «может пригодиться». Предварительное изучение погоды и запланированных мероприятий помогает избежать лишних вещей в багаже. Многофункциональные предметы, способные служить нескольким целям, особенно ценны при ограниченном пространстве. Такой подход делает чемодан легче и упрощает путешествие." },
+                { "subtitle": "Финальная проверка перед выездом", "text": "Непосредственно перед выездом полезно быстро проверить важные документы, такие как паспорт и билеты. Хранение зарядных устройств и аксессуаров в одном месте облегчает их быстрый поиск при необходимости. Также стоит оставить немного свободного места в чемодане для вещей, приобретённых во время поездки. Эти финальные шаги помогают начать путешествие спокойно и уверенно." }
+              ]
+            },
+            "en": {
+              "title": "How to Pack Smart for Any Trip",
+              "intro": "Packing is often treated as a last-minute task, even though it can be a thoughtful and efficient process. The right approach can save time, suitcase space, and unnecessary stress. In this article, we share practical principles useful for any type of trip.",
+              "sections": [
+                { "subtitle": "Start With a List", "text": "Before packing anything, it helps to make a simple list organized by category: clothing, toiletries, electronics, and documents. This helps avoid forgetting important items in the last-minute rush. The list can be reused for future trips, adjusted for the specific destination. This simple step significantly reduces the stress that often comes with packing." },
+                { "subtitle": "Making the Most of Your Space", "text": "Rolling clothes instead of folding them can often save significant space in a suitcase. Small packing organizers help group similar items together and make them easier to find. Heavy items, like shoes, are best placed at the bottom of the suitcase to maintain balance. Together, these simple techniques can noticeably increase usable packing space." },
+                { "subtitle": "Prioritizing What You Actually Need", "text": "It's important to clearly distinguish between what's truly necessary and what merely 'might come in handy.' Checking the weather and planned activities ahead of time helps avoid packing unnecessary items. Multi-purpose items that can serve several functions are especially valuable when space is limited. This approach lightens the suitcase and makes travel easier overall." },
+                { "subtitle": "A Final Check Before Leaving", "text": "Right before departure, it's worth quickly reviewing key documents like passports and tickets. Keeping chargers and accessories together in one spot makes them easy to find when needed. It also helps to leave a bit of empty space in the suitcase for items picked up during the trip. These final steps help start the journey feeling calm and prepared." }
+              ]
+            }
+          }
+        },
+        {
+          "slug": "choosing-the-right-travel-insurance",
+          "content": {
+            "hy": {
+              "title": "Ինչպես ընտրել ճիշտ ճանապարհորդական ապահովագրությունը",
+              "intro": "Ճանապարհորդական ապահովագրությունը հաճախ դիտարկվում է որպես լրացուցիչ ծախս, սակայն այն կարող է լինել կարևոր պաշտպանություն անսպասելի իրավիճակներում։ Ճիշտ ընտրություն կատարելու համար կարևոր է հասկանալ, թե ինչ է ներառում ապահովագրությունը և ինչպես համեմատել տարբերակները։ Այս հոդվածում կներկայացնենք հիմնական գործոնները, որոնց արժե ուշադրություն դարձնել։",
+              "sections": [
+                { "subtitle": "Ինչու է արժե մտածել ապահովագրության մասին", "text": "Անսպասելի իրավիճակները, ինչպիսիք են հիվանդությունը, չեղարկված չվերթները կամ կորցրած ուղեբեռը, կարող են զգալի ֆինանսական բեռ ստեղծել։ Ապահովագրությունը թույլ է տալիս մեղմել այս ռիսկերը՝ ապահովելով որոշակի ֆինանսական պաշտպանություն։ Առանց ապահովագրության ուղևորությունը կարող է թվալ ավելի էժան, սակայն անսպասելի ծախսերը կարող են զգալիորեն գերազանցել խնայողությունը։ Այս պատճառով ապահովագրությունը արժե դիտարկել որպես ներդրում, ոչ թե ավելորդ ծախս։" },
+                { "subtitle": "Ինչի վրա ուշադրություն դարձնել", "text": "Ապահովագրության քաղաքականությունները զգալիորեն տարբերվում են՝ ըստ ծածկույթի շրջանակի և սահմանափակումների։ Կարևոր է ստուգել, թե արդյոք ծածկվում են բժշկական ծախսերը, ուղևորության չեղարկումը և ուղեբեռի կորուստը։ Արժե նաև ուշադրություն դարձնել բացառություններին, ինչպիսիք են նախկինում ունեցած առողջական խնդիրները կամ որոշակի ակտիվությունները։ Մանրամասները ուշադիր կարդալը կարող է կանխել անախորժ անակնկալները հետագայում։" },
+                { "subtitle": "Համեմատելով տարբերակները", "text": "Օգտակար է համեմատել մի քանի ապահովագրական առաջարկներ՝ ըստ գնի, ծածկույթի և հաճախորդների սպասարկման որակի։ Ամենաէժան տարբերակը միշտ չէ, որ լավագույնն է, հատկապես եթե այն ունի սահմանափակ ծածկույթ։ Վերանայումներ կարդալը կարող է օգնել հասկանալ, թե ինչպես է ընկերությունը իրականում վարվում պահանջների դեպքում։ Սա հատկապես կարևոր է երկար կամ հեռավոր ուղևորությունների համար։" },
+                { "subtitle": "Վերջնական խորհուրդներ", "text": "Ապահովագրություն ձեռք բերելուց առաջ արժե հստակ հասկանալ սեփական կարիքները՝ ելնելով ուղևորության տևողությունից և նպատակակետից։ Փաստաթղթերի պատճենները պահելը թվային և թղթային տարբերակով կարող է օգտակար լինել անսպասելի իրավիճակներում։ Կապի տվյալները և պայմանագրի մանրամասները մոտ պահելը հեշտացնում է դիմումի գործընթացը անհրաժեշտության դեպքում։ Ճիշտ նախապատրաստությունը թույլ է տալիս ավելի հանգիստ վայելել ուղևորությունը։" }
+              ]
+            },
+            "ru": {
+              "title": "Как выбрать подходящую туристическую страховку",
+              "intro": "Туристическую страховку часто воспринимают как лишний расход, хотя она может стать важной защитой в непредвиденных ситуациях. Чтобы сделать правильный выбор, важно понимать, что именно входит в страховку, и как сравнивать варианты. В этой статье мы рассмотрим ключевые факторы, на которые стоит обратить внимание.",
+              "sections": [
+                { "subtitle": "Почему стоит задуматься о страховке", "text": "Непредвиденные ситуации, такие как болезнь, отменённый рейс или потерянный багаж, способны создать значительную финансовую нагрузку. Страховка позволяет смягчить эти риски, обеспечивая определённую финансовую защиту. Поездка без страховки может казаться дешевле, но непредвиденные расходы способны значительно превысить эту экономию. Поэтому страховку стоит рассматривать как вложение, а не как лишний расход." },
+                { "subtitle": "На что обратить внимание", "text": "Страховые полисы существенно различаются по объёму покрытия и ограничениям. Важно проверить, покрываются ли медицинские расходы, отмена поездки и утрата багажа. Стоит также обратить внимание на исключения, такие как уже имеющиеся заболевания или определённые виды активности. Внимательное изучение деталей может предотвратить неприятные сюрпризы в будущем." },
+                { "subtitle": "Сравнение вариантов", "text": "Полезно сравнить несколько страховых предложений по цене, покрытию и качеству обслуживания клиентов. Самый дешёвый вариант не всегда оказывается лучшим, особенно если его покрытие ограничено. Чтение отзывов может помочь понять, как компания реально ведёт себя при обработке страховых случаев. Это особенно важно для длительных или удалённых поездок." },
+                { "subtitle": "Заключительные советы", "text": "Перед покупкой страховки стоит чётко определить собственные потребности исходя из продолжительности поездки и направления. Хранение копий документов как в цифровом, так и в бумажном виде может пригодиться в непредвиденных ситуациях. Наличие под рукой контактных данных и деталей договора облегчает процесс обращения при необходимости. Правильная подготовка позволяет спокойнее наслаждаться поездкой." }
+              ]
+            },
+            "en": {
+              "title": "How to Choose the Right Travel Insurance",
+              "intro": "Travel insurance is often seen as an unnecessary expense, yet it can provide essential protection in unexpected situations. Making the right choice requires understanding what coverage actually includes and how to compare options. In this article, we cover the key factors worth considering.",
+              "sections": [
+                { "subtitle": "Why Insurance Is Worth Considering", "text": "Unexpected situations, like illness, cancelled flights, or lost luggage, can create significant financial strain. Insurance helps cushion these risks by providing a degree of financial protection. Traveling without insurance might seem cheaper upfront, but unexpected costs can easily exceed any savings. For this reason, insurance is best viewed as an investment rather than an unnecessary expense." },
+                { "subtitle": "What to Look For", "text": "Insurance policies vary considerably in terms of coverage scope and limitations. It's important to check whether medical expenses, trip cancellation, and lost baggage are covered. It's also worth paying attention to exclusions, such as pre-existing conditions or certain activities. Reading the fine print carefully can prevent unpleasant surprises later on." },
+                { "subtitle": "Comparing Your Options", "text": "It helps to compare several insurance offers based on price, coverage, and quality of customer service. The cheapest option isn't always the best, especially if its coverage is limited. Reading reviews can offer insight into how a company actually handles claims in practice. This is especially important for longer or more remote trips." },
+                { "subtitle": "Final Tips Before You Buy", "text": "Before purchasing insurance, it's worth clearly defining your own needs based on trip length and destination. Keeping copies of documents both digitally and on paper can be helpful in unexpected situations. Having contact details and policy information close at hand makes the claims process easier if needed. Proper preparation allows for a more relaxed, worry-free trip." }
+              ]
+            }
+          }
+        },
+        {
+          "slug": "budget-friendly-city-breaks",
+          "content": {
+            "hy": {
+              "title": "Մատչելի քաղաքային կարճատև ուղևորությունների գաղափարներ",
+              "intro": "Կարճատև քաղաքային ուղևորությունները հիանալի միջոց են հանգստանալու համար՝ առանց մեծ բյուջե պահանջող երկարատև արձակուրդի։ Մի փոքր պլանավորմամբ հնարավոր է վայելել նոր փորձառություններ՝ մնալով ողջամիտ ծախսերի շրջանակում։ Այս հոդվածում կներկայացնենք գործնական գաղափարներ՝ մատչելի քաղաքային ուղևորություն կազմակերպելու համար։",
+              "sections": [
+                { "subtitle": "Ճիշտ ժամանակահատվածի ընտրությունը", "text": "Ուղևորության ամսաթվերը ճկուն պահելը կարող է զգալիորեն ազդել ընդհանուր ծախսերի վրա։ Շաբաթվա միջին օրերին ճանապարհորդելը հաճախ ավելի էժան է, քան հանգստյան օրերին։ Սեզոնային տատանումները նույնպես կարևոր դեր են խաղում, քանի որ ամենազբաղված ժամանակահատվածները սովորաբար ավելի թանկ են։ Նախապես ուսումնասիրելը, թե երբ են գները նվազագույն, կարող է բերել էական խնայողություն։" },
+                { "subtitle": "Կացարանի և տեղաշարժի խնայողաբար ընտրությունը", "text": "Կենտրոնից փոքր հեռավորության վրա գտնվող կացարանները հաճախ ավելի մատչելի են՝ դեռևս ապահովելով հարմար հասանելիություն։ Հանրային տրանսպորտի օգտագործումը մասնավոր տրանսպորտի փոխարեն կարող է զգալիորեն կրճատել ծախսերը։ Որոշ քաղաքներ առաջարկում են զբոսաշրջիկային քարտեր, որոնք միավորում են տրանսպորտը և մուտքի իրավունքը հուշարձաններ՝ ավելի մատչելի գնով։ Այս փոքր որոշումները կարող են հանգեցնել զգալի խնայողության ողջ ուղևորության ընթացքում։" },
+                { "subtitle": "Անվճար և էժան զբաղմունքներ", "text": "Շատ քաղաքներ առաջարկում են անվճար թանգարաններ, զբոսայգիներ և փողոցային փառատոներ, որոնք հարուստ փորձառություն են ապահովում առանց ծախսի։ Տեղական շուկաներով զբոսնելը կամ հանրային այգիներում ժամանակ անցկացնելը կարող են լինել հուշարձանների այցելությունների հաճելի այլընտրանք։ Տեղական սննդի փորձությունը փոքր ռեստորաններում հաճախ ավելի էժան է և ավելի իրական, քան զբոսաշրջային վայրերում։ Այս մոտեցումը թույլ է տալիս ավելի խորը ճանաչել քաղաքը՝ ողջամիտ ծախսերով։" },
+                { "subtitle": "Ընդհանուր բյուջեի կառավարում", "text": "Օրական ծախսերի մոտավոր սահմանաչափ սահմանելը կարող է օգնել խուսափել անսպասելի գերածախսումից։ Արժե նախապես առանձնացնել միջոցներ հիմնական կատեգորիաների համար՝ կացարան, սնունդ, տրանսպորտ և զբաղմունքներ։ Փոքր, անկանխատեսելի ծախսերի համար ֆոնդ թողնելը նույնպես օգտակար է՝ հանգստությունն ապահովելու համար։ Ճիշտ կազմակերպմամբ կարճատև ուղևորությունը կարող է լինել և՛ հարուստ, և՛ մատչելի փորձառություն։" }
+              ]
+            },
+            "ru": {
+              "title": "Идеи для недорогих коротких поездок по городам",
+              "intro": "Короткие поездки по городам — отличный способ отдохнуть без необходимости в длительном и дорогом отпуске. Немного планирования позволяет насладиться новыми впечатлениями, оставаясь в рамках разумного бюджета. В этой статье мы делимся практичными идеями для организации доступной городской поездки.",
+              "sections": [
+                { "subtitle": "Выбор правильного времени", "text": "Гибкость в датах поездки может существенно повлиять на общие расходы. Путешествовать в будние дни часто дешевле, чем в выходные. Сезонные колебания также играют важную роль, поскольку самые загруженные периоды обычно обходятся дороже. Заблаговременное изучение того, когда цены минимальны, может привести к значительной экономии." },
+                { "subtitle": "Экономный выбор жилья и транспорта", "text": "Жильё на небольшом расстоянии от центра часто обходится дешевле, сохраняя при этом удобную доступность. Использование общественного транспорта вместо частного может значительно сократить расходы. Некоторые города предлагают туристические карты, объединяющие транспорт и вход в достопримечательности по более выгодной цене. Эти небольшие решения способны привести к существенной экономии за всю поездку." },
+                { "subtitle": "Бесплатные и недорогие занятия", "text": "Многие города предлагают бесплатные музеи, парки и уличные фестивали, которые дают богатые впечатления без затрат. Прогулки по местным рынкам или время, проведённое в общественных парках, могут стать приятной альтернативой посещению платных достопримечательностей. Попробовать местную кухню в небольших заведениях часто дешевле и аутентичнее, чем в туристических местах. Такой подход позволяет глубже узнать город при разумных расходах." },
+                { "subtitle": "Управление общим бюджетом", "text": "Установление примерного дневного лимита расходов может помочь избежать неожиданного перерасхода. Стоит заранее распределить средства по основным категориям: жильё, питание, транспорт и развлечения. Также полезно оставить небольшой резерв на непредвиденные мелкие расходы, чтобы чувствовать себя спокойнее. При правильной организации короткая поездка может быть одновременно насыщенной и доступной." }
+              ]
+            },
+            "en": {
+              "title": "Budget-Friendly Ideas for Short City Breaks",
+              "intro": "Short city breaks are a great way to unwind without committing to a long, expensive vacation. With a bit of planning, it's possible to enjoy fresh experiences while staying within a reasonable budget. In this article, we share practical ideas for organizing an affordable city getaway.",
+              "sections": [
+                { "subtitle": "Choosing the Right Timing", "text": "Keeping travel dates flexible can significantly affect overall costs. Traveling on weekdays is often cheaper than on weekends. Seasonal fluctuations also play a major role, since the busiest periods are usually the most expensive. Researching in advance when prices tend to dip can lead to meaningful savings." },
+                { "subtitle": "Saving on Accommodation and Transport", "text": "Accommodation a short distance from the city center is often more affordable while still offering convenient access. Using public transportation instead of private options can cut costs considerably. Some cities offer tourist cards that bundle transit and attraction entry at a better combined rate. These small decisions can add up to substantial savings across the whole trip." },
+                { "subtitle": "Free and Low-Cost Activities", "text": "Many cities offer free museums, parks, and street festivals that provide a rich experience at no cost. Wandering through local markets or spending time in public parks can be an enjoyable alternative to paid attractions. Trying local food at small, unassuming spots is often both cheaper and more authentic than dining in touristy areas. This approach allows for a deeper connection with a city at a reasonable cost." },
+                { "subtitle": "Managing Your Overall Budget", "text": "Setting an approximate daily spending limit can help avoid unexpected overspending. It helps to allocate funds in advance across key categories: accommodation, food, transport, and activities. Leaving a small buffer for unplanned minor expenses also adds peace of mind. With the right organization, a short trip can be both rich in experience and genuinely affordable." }
+              ]
+            }
+          }
+        }
+      ]
+    },
+    {
+      "slug": "finance",
+      "translations": {
+        "hy": { "name": "Ֆինանսներ" },
+        "ru": { "name": "Финансы" },
+        "en": { "name": "Finance" }
+      },
+      "articles": [
+        {
+          "slug": "building-an-emergency-fund",
+          "content": {
+            "hy": {
+              "title": "Ինչպես կառուցել արտակարգ իրավիճակների ֆոնդ",
+              "intro": "Արտակարգ իրավիճակների ֆոնդը ֆինանսական կայունության հիմնական բաղադրիչներից մեկն է։ Այն ապահովում է որոշակի հանգստություն անսպասելի ծախսերի կամ եկամտի կորստի դեպքում։ Այս հոդվածում կքննարկենք, թե ինչպես աստիճանաբար կառուցել այդպիսի ֆոնդ՝ առանց ֆինանսական ծանրաբեռնվածության։",
+              "sections": [
+                { "subtitle": "Ինչու է կարևոր այս ֆոնդը", "text": "Առանց խնայողությունների, անսպասելի ծախսերը, ինչպիսիք են բժշկական հաշիվները կամ մեքենայի վերանորոգումը, կարող են հանգեցնել պարտքերի կուտակման։ Արտակարգ իրավիճակների ֆոնդը ծառայում է որպես բուֆեր, որը թույլ է տալիս հաղթահարել այս իրավիճակները՝ առանց ֆինանսական կայունության կորստի։ Այն նաև նվազեցնում է հոգեբանական սթրեսը, որը հաճախ ուղեկցում է ֆինանսական անորոշությանը։ Այս պատճառով այն արժե դիտարկել որպես ֆինանսական պլանավորման հիմք, ոչ թե ավելորդություն։" },
+                { "subtitle": "Իրատեսական նպատակ սահմանելը", "text": "Ընդհանուր խորհուրդն է նպատակադրել երեքից վեց ամսվա հիմնական ծախսերին համարժեք գումար, սակայն սկիզբը կարող է լինել շատ ավելի փոքր։ Նույնիսկ համեստ, բայց կանոնավոր խնայողությունները ժամանակի ընթացքում կուտակվում են։ Կարևոր է նպատակը հարմարեցնել անհատական հանգամանքներին՝ եկամտի կայունությանն ու ընտանեկան պատասխանատվություններին համապատասխան։ Իրատեսական նպատակը ավելի հեշտ է պահպանել, քան անիրագործելի մեկը։" },
+                { "subtitle": "Խնայողությունների ավտոմատացում", "text": "Ավտոմատ փոխանցումներ կարգավորելը աշխատավարձ ստանալուց անմիջապես հետո կարող է էապես հեշտացնել կանոնավոր խնայողությունը։ Այս մոտեցումը նվազեցնում է գայթակղությունը ծախսել գումարը, քանի որ այն ավտոմատ կերպով հեռացվում է ամենօրյա հաշվից։ Նույնիսկ փոքր, հետևողական գումարները ժամանակի ընթացքում կարող են էապես աճել։ Ավտոմատացումը նաև նվազեցնում է կամային որոշումների անհրաժեշտությունը ամեն ամիս։" },
+                { "subtitle": "Ֆոնդը պահպանելու և օգտագործելու սկզբունքներ", "text": "Կարևոր է արտակարգ իրավիճակների ֆոնդը պահել հեշտությամբ հասանելի, բայց ամենօրյա ծախսերից առանձնացված հաշվում։ Այն պետք է օգտագործվի միայն իրական արտակարգ իրավիճակներում, ոչ թե ամենօրյա ցանկությունների համար։ Եթե ֆոնդից միջոցներ են օգտագործվում, արժե ունենալ պլան դրանք վերականգնելու համար։ Ժամանակի ընթացքում այս ֆոնդի առկայությունը դառնում է ֆինանսական անվտանգության զգացողության հիմնական աղբյուր։" }
+              ]
+            },
+            "ru": {
+              "title": "Как создать резервный фонд на непредвиденные расходы",
+              "intro": "Резервный фонд — одна из ключевых составляющих финансовой стабильности. Он обеспечивает определённое спокойствие в случае непредвиденных расходов или потери дохода. В этой статье мы рассмотрим, как постепенно создать такой фонд без лишней финансовой нагрузки.",
+              "sections": [
+                { "subtitle": "Почему этот фонд важен", "text": "Без накоплений непредвиденные расходы, такие как медицинские счета или ремонт автомобиля, могут привести к накоплению долгов. Резервный фонд служит буфером, позволяющим справиться с такими ситуациями без потери финансовой устойчивости. Он также снижает психологический стресс, часто сопровождающий финансовую неопределённость. Поэтому его стоит рассматривать как основу финансового планирования, а не излишество." },
+                { "subtitle": "Как поставить реалистичную цель", "text": "Общая рекомендация — накопить сумму, эквивалентную трём-шести месяцам основных расходов, но начинать можно с гораздо меньшего. Даже скромные, но регулярные накопления со временем складываются в значительную сумму. Важно адаптировать цель под личные обстоятельства — стабильность дохода и семейные обязательства. Реалистичную цель гораздо легче придерживаться, чем недостижимую." },
+                { "subtitle": "Автоматизация накоплений", "text": "Настройка автоматических переводов сразу после получения зарплаты может значительно облегчить регулярные накопления. Такой подход снижает соблазн потратить деньги, поскольку они автоматически списываются с основного счёта. Даже небольшие, но последовательные суммы со временем могут существенно вырасти. Автоматизация также снижает необходимость принимать волевые решения каждый месяц." },
+                { "subtitle": "Как хранить и использовать фонд", "text": "Важно держать резервный фонд на легкодоступном, но отдельном от повседневных расходов счёте. Использовать его следует только в случае настоящих непредвиденных ситуаций, а не ради повседневных желаний. Если средства из фонда были потрачены, стоит иметь план по их восстановлению. Со временем наличие такого фонда становится главным источником ощущения финансовой защищённости." }
+              ]
+            },
+            "en": {
+              "title": "How to Build an Emergency Fund",
+              "intro": "An emergency fund is one of the key building blocks of financial stability. It provides a degree of peace of mind in the face of unexpected expenses or loss of income. In this article, we look at how to gradually build such a fund without creating financial strain.",
+              "sections": [
+                { "subtitle": "Why This Fund Matters", "text": "Without savings, unexpected expenses like medical bills or car repairs can lead to accumulating debt. An emergency fund acts as a buffer, allowing these situations to be handled without losing financial stability. It also reduces the psychological stress that often accompanies financial uncertainty. For this reason, it's worth treating as a foundation of financial planning rather than an extra." },
+                { "subtitle": "Setting a Realistic Goal", "text": "A common guideline is to aim for an amount equal to three to six months of essential expenses, but it's fine to start much smaller. Even modest, consistent savings add up meaningfully over time. It's important to tailor the goal to personal circumstances, such as income stability and family responsibilities. A realistic goal is far easier to stick to than an unattainable one." },
+                { "subtitle": "Automating Your Savings", "text": "Setting up automatic transfers right after payday can make regular saving much easier to sustain. This approach reduces the temptation to spend the money, since it's removed from the everyday account automatically. Even small, consistent amounts can grow substantially over time. Automation also reduces the need to make a willpower-based decision every single month." },
+                { "subtitle": "Keeping and Using the Fund Wisely", "text": "It's important to keep the emergency fund in an account that's easily accessible but separate from everyday spending. It should be used only for genuine emergencies, not everyday wants. If funds are used, it's worth having a plan to rebuild them afterward. Over time, having this fund becomes a major source of a lasting sense of financial security." }
+              ]
+            }
+          }
+        },
+        {
+          "slug": "understanding-budgeting-methods",
+          "content": {
+            "hy": {
+              "title": "Բյուջետավորման հիմնական մեթոդները",
+              "intro": "Բյուջե կազմելը կարող է թվալ ձանձրալի գործողություն, սակայն այն ֆինանսական վերահսկողության հիմնական գործիքն է։ Գոյություն ունեն տարբեր մեթոդներ, որոնցից յուրաքանչյուրը հարմար է տարբեր կենսակերպի և նախասիրությունների համար։ Այս հոդվածում կներկայացնենք ամենատարածված մոտեցումները և դրանց առանձնահատկությունները։",
+              "sections": [
+                { "subtitle": "Պարզ տոկոսային բաշխման մեթոդ", "text": "Այս մեթոդը եկամուտը բաժանում է մի քանի լայն կատեգորիաների, ինչպիսիք են անհրաժեշտ ծախսերը, ցանկալի ծախսերը և խնայողությունները։ Առավելությունն այն է, որ այն պարզ է հասկանալի և չի պահանջում մանրամասն հետևում ամեն մեկ ծախսի։ Այս մոտեցումը հատկապես հարմար է նրանց համար, ովքեր նոր են սկսում բյուջե կազմել։ Այն ապահովում է ընդհանուր ուղղություն՝ առանց չափազանց խստացնելու ամենօրյա ծախսերը։" },
+                { "subtitle": "Ամեն դոլարին նպատակ տալու մեթոդ", "text": "Այս ավելի մանրամասն մոտեցումը պահանջում է, որ ողջ եկամուտը հատկացվի կոնկրետ նպատակների՝ մինչև ոչինչ չմնա չպլանավորված։ Այն ապահովում է ֆինանսների լիարժեք վերահսկողություն և օգնում է բացահայտել ավելորդ ծախսերը։ Այս մեթոդը պահանջում է ավելի շատ ժամանակ և ուշադրություն, սակայն հատկապես օգտակար է նրանց համար, ովքեր ցանկանում են հասնել կոնկրետ ֆինանսական նպատակների։ Հետևողականությունը այս մեթոդի հաջողության հիմնական պայմանն է։" },
+                { "subtitle": "Ավտոմատացված բյուջետավորում", "text": "Որոշ մարդիկ նախընտրում են ավտոմատացնել իրենց ֆինանսները՝ կարգավորելով ավտոմատ փոխանցումներ տարբեր հաշիվների կամ նպատակների համար։ Այս մոտեցումը նվազեցնում է ամենօրյա որոշումների բեռը և ապահովում հետևողականություն։ Այն հատկապես հարմար է զբաղված մարդկանց համար, ովքեր նախընտրում են նվազագույն ձեռքով կառավարում։ Սակայն ժամանակ առ ժամանակ վերանայումը դեռևս անհրաժեշտ է՝ համոզվելու, որ համակարգը դեռ համապատասխանում է իրական կարիքներին։" },
+                { "subtitle": "Ճիշտ մեթոդ ընտրելը", "text": "Լավագույն բյուջետավորման մեթոդը նա է, որը իրատեսորեն կպահպանվի երկարաժամկետ։ Արժե փորձարկել մի քանի մոտեցում՝ տեսնելու, թե որն է ավելի բնական զգացվում անձնական սովորությունների համատեքստում։ Մեթոդները կարելի է նաև համադրել՝ ստեղծելով հիբրիդային համակարգ, որը համապատասխանում է կոնկրետ իրավիճակին։ Ի վերջո, հետևողականությունը ավելի կարևոր է, քան մեթոդի կատարելությունը։" }
+              ]
+            },
+            "ru": {
+              "title": "Основные методы составления бюджета",
+              "intro": "Составление бюджета может казаться скучным занятием, но это ключевой инструмент финансового контроля. Существует несколько методов, каждый из которых подходит разным стилям жизни и предпочтениям. В этой статье мы рассмотрим самые распространённые подходы и их особенности.",
+              "sections": [
+                { "subtitle": "Метод простого процентного распределения", "text": "Этот метод делит доход на несколько широких категорий, таких как необходимые расходы, желаемые траты и сбережения. Его преимущество в том, что он прост для понимания и не требует детального отслеживания каждой покупки. Такой подход особенно удобен для тех, кто только начинает вести бюджет. Он задаёт общее направление, не делая повседневные траты слишком жёсткими." },
+                { "subtitle": "Метод «назначения каждому рублю задачи»", "text": "Этот более детальный подход требует, чтобы весь доход был распределён по конкретным целям, пока не останется ничего незапланированного. Он обеспечивает полный контроль над финансами и помогает выявить лишние траты. Метод требует больше времени и внимания, но особенно полезен тем, кто стремится к конкретным финансовым целям. Последовательность — ключевое условие успеха этого метода." },
+                { "subtitle": "Автоматизированное бюджетирование", "text": "Некоторые люди предпочитают автоматизировать свои финансы, настраивая автоматические переводы на разные счета или цели. Такой подход снижает нагрузку от ежедневных решений и обеспечивает последовательность. Он особенно удобен для занятых людей, предпочитающих минимальное ручное управление. Тем не менее периодический пересмотр всё же необходим, чтобы убедиться, что система по-прежнему соответствует реальным потребностям." },
+                { "subtitle": "Как выбрать подходящий метод", "text": "Лучший метод бюджетирования — тот, которого реально придерживаться в долгосрочной перспективе. Стоит попробовать несколько подходов, чтобы понять, какой из них ощущается более естественным с учётом личных привычек. Методы также можно комбинировать, создавая гибридную систему, подходящую конкретной ситуации. В конечном счёте последовательность важнее идеальности метода." }
+              ]
+            },
+            "en": {
+              "title": "Understanding the Basic Budgeting Methods",
+              "intro": "Budgeting can seem like a tedious task, but it's a core tool for financial control. Several methods exist, each suited to different lifestyles and preferences. In this article, we cover the most common approaches and what sets them apart.",
+              "sections": [
+                { "subtitle": "The Simple Percentage Split Method", "text": "This method divides income into a few broad categories, such as essential expenses, discretionary spending, and savings. Its advantage is that it's easy to understand and doesn't require tracking every single purchase. This approach is especially suited to those just starting to budget. It offers general direction without being overly restrictive about day-to-day spending." },
+                { "subtitle": "The Give-Every-Dollar-a-Job Method", "text": "This more detailed approach requires that all income be assigned to specific purposes until nothing is left unplanned. It provides full visibility into finances and helps identify unnecessary spending. This method takes more time and attention but is especially useful for people working toward specific financial goals. Consistency is the key condition for this method's success." },
+                { "subtitle": "Automated Budgeting", "text": "Some people prefer to automate their finances by setting up automatic transfers to different accounts or goals. This approach reduces the burden of daily decisions and supports consistency over time. It's especially suited to busy people who prefer minimal hands-on management. Still, periodic review remains necessary to ensure the system still matches actual needs." },
+                { "subtitle": "Choosing the Right Method", "text": "The best budgeting method is the one that's realistically sustainable in the long run. It's worth trying a few approaches to see which feels most natural given personal habits. Methods can also be combined into a hybrid system tailored to a specific situation. Ultimately, consistency matters more than the perfection of any one method." }
+              ]
+            }
+          }
+        },
+        {
+          "slug": "basics-of-saving-for-retirement",
+          "content": {
+            "hy": {
+              "title": "Կենսաթոշակի համար խնայելու հիմունքները",
+              "intro": "Կենսաթոշակի համար խնայելը հաճախ թվում է հեռավոր նպատակ, հատկապես երիտասարդ տարիքում։ Սակայն որքան շուտ սկսվի այս գործընթացը, այնքան ավելի մեծ ազդեցություն կարող են ունենալ նույնիսկ փոքր ներդրումները ժամանակի ընթացքում։ Այս հոդվածում կներկայացնենք հիմնական հասկացությունները, որոնք օգտակար են սկսելու համար։",
+              "sections": [
+                { "subtitle": "Ինչու է կարևոր վաղ սկսելը", "text": "Ժամանակը կարևոր դեր է խաղում խնայողությունների աճի գործընթացում, քանի որ կուտակված տոկոսները ժամանակի ընթացքում ավելանում են ավելի մեծ գումարի վրա։ Այս պատճառով նույնիսկ համեստ, բայց կանոնավոր ներդրումները երիտասարդ տարիքում կարող են հետագայում հանգեցնել զգալիորեն ավելի մեծ արդյունքի։ Սպասելը մինչև ավելի ուշ տարիքը հաճախ նշանակում է, որ ավելի մեծ գումարներ պետք է ներդրվեն՝ նույն նպատակին հասնելու համար։ Վաղ սկսելը նաև ժամանակ է տալիս հարմարվելու և ուղղումներ կատարելու ընթացքում։" },
+                { "subtitle": "Իրատեսական նպատակներ սահմանել", "text": "Կենսաթոշակային նպատակները պետք է հիմնված լինեն անհատական հանգամանքների վրա՝ ներառյալ ապագա ծախսերի ակնկալիքները և ապրելակերպի նախընտրությունները։ Ընդհանուր հաշվարկները կարող են ծառայել որպես ելակետ, սակայն կարևոր է դրանք ժամանակ առ ժամանակ վերանայել։ Նպատակները կարող են փոփոխվել կյանքի տարբեր փուլերում, ուստի ճկունությունը կարևոր է։ Իրատեսական, բայց հստակ նպատակը օգնում է պահպանել մոտիվացիան երկարաժամկետում։" },
+                { "subtitle": "Դիվերսիֆիկացիայի դերը", "text": "Խնայողությունները մի քանի տարբեր տեսակի գործիքների միջև բաշխելը կարող է օգնել նվազեցնել ընդհանուր ռիսկը։ Դիվերսիֆիկացիան չի երաշխավորում որոշակի արդյունք, բայց կարող է հարթեցնել տատանումները ժամանակի ընթացքում։ Ընտրությունները պետք է համապատասխանեն անձնական ռիսկի հանդուրժողականությանը և ժամանակային հորիզոնին։ Պարբերաբար վերանայումը օգնում է համոզվել, որ բաշխումը դեռևս համապատասխանում է փոփոխվող հանգամանքներին։" },
+                { "subtitle": "Հետևողականության կարևորությունը", "text": "Կենսաթոշակային խնայողությունները կառուցելը ավելի շատ նման է մարաթոնի, քան սպրինտի։ Կանոնավոր, նույնիսկ փոքր ներդրումները ժամանակի ընթացքում ավելի արդյունավետ են, քան հազվադեպ մեծ գումարները։ Շուկայական տատանումների ժամանակ հանգիստ մնալը և երկարաժամկետ տեսլականը պահպանելը հաճախ ավելի օգտակար է, քան հապճեպ որոշումները։ Այս մոտեցումը ժամանակի ընթացքում կարող է օգնել կառուցել ֆինանսական ավելի ապահով ապագա։" }
+              ]
+            },
+            "ru": {
+              "title": "Основы накоплений на пенсию",
+              "intro": "Накопления на пенсию часто кажутся далёкой целью, особенно в молодом возрасте. Но чем раньше начинается этот процесс, тем больший эффект со временем могут дать даже небольшие вложения. В этой статье мы рассмотрим базовые понятия, полезные для начала этого пути.",
+              "sections": [
+                { "subtitle": "Почему важно начать раньше", "text": "Время играет ключевую роль в росте накоплений, поскольку накопленные проценты со временем начисляются на всё большую сумму. Поэтому даже скромные, но регулярные вложения в молодом возрасте могут впоследствии привести к значительно большему результату. Ожидание до более позднего возраста часто означает необходимость вкладывать гораздо большие суммы для достижения той же цели. Раннее начало также даёт время на адаптацию и корректировку курса по пути." },
+                { "subtitle": "Постановка реалистичных целей", "text": "Пенсионные цели должны основываться на индивидуальных обстоятельствах, включая ожидаемые будущие расходы и предпочтения в образе жизни. Общие расчёты могут служить отправной точкой, но важно периодически их пересматривать. Цели могут меняться на разных этапах жизни, поэтому гибкость имеет значение. Реалистичная, но чёткая цель помогает сохранять мотивацию в долгосрочной перспективе." },
+                { "subtitle": "Роль диверсификации", "text": "Распределение накоплений между разными видами инструментов может помочь снизить общий риск. Диверсификация не гарантирует конкретного результата, но способна сгладить колебания со временем. Выбор должен соответствовать личной терпимости к риску и временному горизонту. Периодический пересмотр помогает убедиться, что распределение по-прежнему соответствует меняющимся обстоятельствам." },
+                { "subtitle": "Важность последовательности", "text": "Формирование пенсионных накоплений больше похоже на марафон, чем на спринт. Регулярные, даже небольшие вложения со временем оказываются эффективнее редких крупных сумм. Сохранение спокойствия во время рыночных колебаний и удержание долгосрочного взгляда часто полезнее поспешных решений. Такой подход способен со временем помочь построить более надёжное финансовое будущее." }
+              ]
+            },
+            "en": {
+              "title": "The Basics of Saving for Retirement",
+              "intro": "Saving for retirement often feels like a distant goal, especially earlier in life. But the sooner this process begins, the more impact even modest contributions can have over time. In this article, we cover foundational concepts useful for getting started.",
+              "sections": [
+                { "subtitle": "Why Starting Early Matters", "text": "Time plays a crucial role in the growth of savings, since accumulated returns compound on an increasingly larger balance over the years. Because of this, even modest but regular contributions made earlier in life can lead to a significantly larger outcome down the road. Waiting until later often means needing to contribute much larger amounts to reach the same goal. Starting early also leaves room to adjust and course-correct along the way." },
+                { "subtitle": "Setting Realistic Goals", "text": "Retirement goals should be based on individual circumstances, including expected future expenses and lifestyle preferences. General calculations can serve as a starting point, but it's important to revisit them periodically. Goals can shift across different life stages, so flexibility matters. A realistic yet clear goal helps sustain motivation over the long term." },
+                { "subtitle": "The Role of Diversification", "text": "Spreading savings across different types of instruments can help reduce overall risk. Diversification doesn't guarantee a specific outcome, but it can smooth out fluctuations over time. Choices should match personal risk tolerance and time horizon. Periodic review helps ensure the allocation still fits changing circumstances." },
+                { "subtitle": "Why Consistency Matters Most", "text": "Building retirement savings is more like a marathon than a sprint. Regular, even small contributions tend to be more effective over time than infrequent large ones. Staying calm during market fluctuations and keeping a long-term perspective is often more valuable than reacting hastily. This approach can, over time, help build a more secure financial future." }
+              ]
+            }
+          }
+        }
+      ]
+    },
+    {
+      "slug": "sports",
+      "translations": {
+        "hy": { "name": "Սպորտ" },
+        "ru": { "name": "Спорт" },
+        "en": { "name": "Sports" }
+      },
+      "articles": [
+        {
+          "slug": "getting-started-with-running",
+          "content": {
+            "hy": {
+              "title": "Ինչպես սկսել վազել՝ սկսնակների ուղեցույց",
+              "intro": "Վազքը մատչելի և արդյունավետ ֆիզիկական ակտիվություն է, որը հնարավոր է սկսել գրեթե ցանկացած վայրում։ Սակայն ճիշտ մոտեցումը կարևոր է՝ խուսափելու համար վնասվածքներից և պահպանելու մոտիվացիան։ Այս հոդվածում կներկայացնենք հիմնական քայլերը սկսնակների համար։",
+              "sections": [
+                { "subtitle": "Սկսեք աստիճանաբար", "text": "Նոր վազորդների ամենատարածված սխալը չափազանց արագ սկսելն է, ինչը կարող է հանգեցնել հոգնածության կամ վնասվածքի։ Ավելի արդյունավետ է հերթափոխել վազքի և քայլքի ժամանակահատվածները՝ աստիճանաբար մեծացնելով վազքի տևողությունը։ Այս մոտեցումը թույլ է տալիս մարմնին հարմարվել նոր ծանրաբեռնվածությանը՝ նվազագույն ռիսկով։ Համբերությունը այս փուլում հատկապես կարևոր է երկարաժամկետ հաջողության համար։" },
+                { "subtitle": "Ճիշտ կոշիկի կարևորությունը", "text": "Հարմար վազքի կոշիկները կարող են զգալիորեն նվազեցնել վնասվածքի ռիսկը և բարելավել հարմարավետությունը։ Կոշիկն ընտրելիս արժե հաշվի առնել ոտքի ձևը և այն մակերեսը, որի վրա հիմնականում վազելու եք։ Հին կամ մաշված կոշիկները կարող են բացասաբար ազդել կեցվածքի և հոդերի վրա։ Այս պատճառով արժե պարբերաբար ստուգել կոշիկի վիճակը և անհրաժեշտության դեպքում փոխարինել այն։" },
+                { "subtitle": "Տաքացման և հովացման նշանակությունը", "text": "Վազքից առաջ կարճ տաքացումը նախապատրաստում է մկանները և նվազեցնում վնասվածքի հավանականությունը։ Վազքից հետո հանգիստ քայլքը և թեթև ձգվածքները օգնում են մարմնին աստիճանաբար վերադառնալ հանգիստ վիճակի։ Այս պարզ քայլերը հաճախ անտեսվում են սկսնակների կողմից, սակայն կարող են էական տարբերություն ստեղծել ընդհանուր ինքնազգացողության մեջ։ Հետևողական կիրառումը ժամանակի ընթացքում դառնում է բնական սովորություն։" },
+                { "subtitle": "Մոտիվացիայի պահպանումը", "text": "Փոքր, հասանելի նպատակներ սահմանելը կարող է օգնել պահպանել մոտիվացիան սկզբնական փուլում։ Առաջընթացը հետևելը, նույնիսկ պարզ նշումների միջոցով, ստեղծում է հաջողության զգացում, որը խրախուսում է շարունակել։ Վազքը ընկերների հետ կամ խմբերով կարող է ավելացնել հաճելիության և պատասխանատվության զգացումը։ Ի վերջո, հետևողականությունը, ոչ թե արագությունը, դառնում է երկարաժամկետ հաջողության հիմնական գործոնը։" }
+              ]
+            },
+            "ru": {
+              "title": "Как начать бегать: руководство для новичков",
+              "intro": "Бег — доступный и эффективный вид физической активности, которым можно заняться практически в любом месте. Однако правильный подход важен, чтобы избежать травм и сохранить мотивацию. В этой статье мы рассмотрим основные шаги для начинающих.",
+              "sections": [
+                { "subtitle": "Начинайте постепенно", "text": "Самая распространённая ошибка новичков — слишком быстрый старт, который может привести к усталости или травме. Гораздо эффективнее чередовать периоды бега и ходьбы, постепенно увеличивая продолжительность бега. Такой подход позволяет телу адаптироваться к новой нагрузке с минимальным риском. Терпение на этом этапе особенно важно для долгосрочного успеха." },
+                { "subtitle": "Важность подходящей обуви", "text": "Подходящие беговые кроссовки могут значительно снизить риск травм и повысить комфорт. При выборе обуви стоит учитывать форму стопы и поверхность, по которой вы в основном будете бегать. Старая или изношенная обувь может негативно сказаться на осанке и суставах. Поэтому стоит регулярно проверять состояние обуви и при необходимости заменять её." },
+                { "subtitle": "Значение разминки и заминки", "text": "Короткая разминка перед бегом подготавливает мышцы и снижает вероятность травм. Спокойная ходьба и лёгкая растяжка после бега помогают телу постепенно вернуться в состояние покоя. Эти простые шаги часто игнорируются новичками, но способны заметно повлиять на общее самочувствие. Последовательное применение со временем становится естественной привычкой." },
+                { "subtitle": "Как сохранить мотивацию", "text": "Постановка небольших, достижимых целей помогает сохранять мотивацию на начальном этапе. Отслеживание прогресса, даже с помощью простых заметок, создаёт чувство успеха, которое побуждает продолжать. Бег с друзьями или в группе может усилить удовольствие и чувство ответственности. В конечном счёте именно последовательность, а не скорость, становится главным фактором долгосрочного успеха." }
+              ]
+            },
+            "en": {
+              "title": "How to Start Running: A Beginner's Guide",
+              "intro": "Running is an accessible and effective form of physical activity that can be started almost anywhere. However, the right approach matters to avoid injury and stay motivated. In this article, we outline the key steps for beginners.",
+              "sections": [
+                { "subtitle": "Start Gradually", "text": "The most common mistake new runners make is starting too fast, which can lead to fatigue or injury. It's far more effective to alternate between periods of running and walking, gradually increasing running time. This approach allows the body to adapt to the new load with minimal risk. Patience at this stage is especially important for long-term success." },
+                { "subtitle": "Why the Right Shoes Matter", "text": "Properly fitted running shoes can significantly reduce the risk of injury and improve comfort. When choosing shoes, it's worth considering foot shape and the surface you'll mostly be running on. Old or worn-out shoes can negatively affect posture and joint health. For this reason, it's worth regularly checking shoe condition and replacing them when needed." },
+                { "subtitle": "The Value of Warming Up and Cooling Down", "text": "A short warm-up before running prepares the muscles and reduces the likelihood of injury. A calm walk and light stretching afterward help the body gradually return to a resting state. These simple steps are often overlooked by beginners but can make a noticeable difference in overall well-being. Consistent practice turns this into a natural habit over time." },
+                { "subtitle": "Staying Motivated", "text": "Setting small, achievable goals can help sustain motivation in the early stages. Tracking progress, even with simple notes, creates a sense of accomplishment that encourages continuing. Running with friends or in a group can add enjoyment and a sense of accountability. Ultimately, consistency, not speed, becomes the key factor in long-term success." }
+              ]
+            }
+          }
+        },
+        {
+          "slug": "home-workout-equipment-essentials",
+          "content": {
+            "hy": {
+              "title": "Տնային մարզումների հիմնական սարքավորումները",
+              "intro": "Տանը մարզվելը դարձել է ավելի տարածված ընտրություն՝ իր հարմարավետության և ճկունության շնորհիվ։ Սակայն մարզասրահի զգացողությունը ստեղծելու համար կարևոր չէ ունենալ թանկարժեք սարքավորումներ։ Այս հոդվածում կներկայացնենք հիմնական գործիքները, որոնք կարող են ապահովել բազմազան և արդյունավետ մարզումներ։",
+              "sections": [
+                { "subtitle": "Սեփական մարմնի քաշով վարժություններ", "text": "Շատ արդյունավետ վարժություններ կարելի է կատարել առանց որևէ սարքավորման՝ օգտագործելով միայն սեփական մարմնի քաշը։ Սրանք ներառում են մկանների ամրապնդման, ճկունության և սրտանոթային համակարգի մարզումներ։ Այս տեսակի վարժությունները հատկապես հարմար են սկսնակների համար, քանի որ դրանք հեշտ է հարմարեցնել տարբեր մակարդակների։ Սարքավորման բացակայությունը չի նշանակում, որ մարզումը պակաս արդյունավետ է։" },
+                { "subtitle": "Պարզ, բազմակողմանի գործիքներ", "text": "Փոքր, մատչելի գործիքներ, ինչպիսիք են դիմադրության ժապավենները, կարող են զգալիորեն ընդլայնել մարզումների բազմազանությունը։ Այս գործիքները հեշտ է պահել և տեղափոխել, ինչը դրանք հարմար է դարձնում փոքր տարածքների համար։ Դրանց կիրառումը թույլ է տալիս կենտրոնանալ կոնկրետ մկանային խմբերի վրա՝ ավելացնելով դիմադրությունը աստիճանաբար։ Այս փոքր ներդրումները կարող են զգալիորեն բարձրացնել մարզումների արդյունավետությունը։" },
+                { "subtitle": "Տարածքի և անվտանգության կազմակերպում", "text": "Նույնիսկ փոքր տարածքում կարելի է ստեղծել հարմար մարզման անկյուն՝ ազատ պահելով հիմնական տեղը շարժման համար։ Հատակի համապատասխան ծածկույթը կարող է նվազեցնել վնասվածքի ռիսկը և պաշտպանել հատակը։ Լավ օդափոխությունը և բավարար լուսավորությունը նույնպես նպաստում են ավելի հաճելի մարզման փորձառության։ Այս փոքր կազմակերպչական քայլերը մեծացնում են հետևողականության հավանականությունը։" },
+                { "subtitle": "Հետևողականության պահպանումը", "text": "Տնային մարզումների ամենամեծ մարտահրավերը հաճախ ոչ թե սարքավորումն է, այլ հետևողականությունը։ Նախապես որոշված ժամանակացույցը կարող է օգնել մարզումը վերածել կանոնավոր սովորության։ Փոքր, հասանելի նպատակներ սահմանելը նպաստում է մոտիվացիայի պահպանմանը երկարաժամկետում։ Ի վերջո, կանոնավոր միջին ինտենսիվության մարզումները հաճախ ավելի արդյունավետ են, քան հազվադեպ ծայրահեղ ջանքերը։" }
+              ]
+            },
+            "ru": {
+              "title": "Основное оборудование для тренировок дома",
+              "intro": "Тренировки дома стали более популярным выбором благодаря удобству и гибкости. Однако для создания ощущения полноценного зала вовсе не обязательно иметь дорогостоящее оборудование. В этой статье мы рассмотрим базовые инструменты, которые позволяют проводить разнообразные и эффективные тренировки.",
+              "sections": [
+                { "subtitle": "Упражнения с собственным весом", "text": "Множество эффективных упражнений можно выполнять вообще без оборудования, используя только вес собственного тела. Сюда входят упражнения на укрепление мышц, гибкость и сердечно-сосудистую систему. Такие упражнения особенно подходят новичкам, поскольку их легко адаптировать под разный уровень подготовки. Отсутствие оборудования не означает, что тренировка становится менее эффективной." },
+                { "subtitle": "Простые многофункциональные инструменты", "text": "Небольшие и доступные инструменты, такие как резиновые ленты сопротивления, способны значительно расширить разнообразие тренировок. Их легко хранить и перевозить, что делает их удобными для небольших пространств. Их использование позволяет прицельно работать над конкретными группами мышц, постепенно увеличивая сопротивление. Эти небольшие вложения способны заметно повысить эффективность тренировок." },
+                { "subtitle": "Организация пространства и безопасности", "text": "Даже на небольшой площади можно обустроить удобный уголок для тренировок, оставив достаточно свободного места для движения. Подходящее покрытие пола может снизить риск травм и защитить сам пол. Хорошая вентиляция и достаточное освещение также способствуют более приятным тренировкам. Эти небольшие организационные шаги повышают вероятность регулярных занятий." },
+                { "subtitle": "Как сохранить регулярность", "text": "Главная сложность домашних тренировок часто кроется не в оборудовании, а в регулярности. Заранее составленное расписание может помочь превратить тренировки в постоянную привычку. Постановка небольших, достижимых целей способствует сохранению мотивации в долгосрочной перспективе. В конечном счёте регулярные тренировки средней интенсивности часто оказываются эффективнее редких изнурительных усилий." }
+              ]
+            },
+            "en": {
+              "title": "Essential Equipment for Home Workouts",
+              "intro": "Working out at home has become a more popular choice thanks to its convenience and flexibility. But creating a gym-like experience doesn't require expensive equipment. In this article, we cover the essential tools that can support varied and effective workouts.",
+              "sections": [
+                { "subtitle": "Bodyweight Exercises", "text": "Many effective exercises can be performed with no equipment at all, using only your own body weight. These include exercises for strength, flexibility, and cardiovascular fitness. This type of exercise is especially well-suited to beginners, since it's easy to adapt to different fitness levels. Lacking equipment doesn't mean a workout is any less effective." },
+                { "subtitle": "Simple, Versatile Tools", "text": "Small, affordable tools like resistance bands can significantly expand the variety of possible workouts. They're easy to store and transport, making them ideal for small spaces. Using them allows you to target specific muscle groups while gradually increasing resistance. These small investments can meaningfully boost workout effectiveness." },
+                { "subtitle": "Organizing Space and Safety", "text": "Even in a small area, it's possible to set up a comfortable workout corner while keeping enough open space for movement. Appropriate flooring can reduce injury risk and protect the floor itself. Good ventilation and adequate lighting also contribute to a more pleasant workout experience. These small organizational steps increase the likelihood of staying consistent." },
+                { "subtitle": "Staying Consistent", "text": "The biggest challenge with home workouts is often not the equipment but consistency. A pre-planned schedule can help turn exercise into a regular habit. Setting small, achievable goals supports sustained motivation over the long term. Ultimately, regular moderate-intensity workouts are often more effective than infrequent, extreme efforts." }
+              ]
+            }
+          }
+        },
+        {
+          "slug": "improving-flexibility-and-mobility",
+          "content": {
+            "hy": {
+              "title": "Ինչպես բարելավել ճկունությունը և շարժունակությունը",
+              "intro": "Ճկունությունն ու շարժունակությունը հաճախ անտեսվում են ուժային և սրտանոթային մարզումների համեմատ, սակայն դրանք հավասարապես կարևոր են ընդհանուր ֆիզիկական բարեկեցության համար։ Լավ շարժունակությունը նվազեցնում է վնասվածքի ռիսկը և բարելավում ամենօրյա շարժումների հարմարավետությունը։ Այս հոդվածում կքննարկենք, թե ինչպես աստիճանաբար զարգացնել այս ասպեկտները։",
+              "sections": [
+                { "subtitle": "Ճկունության և շարժունակության տարբերությունը", "text": "Ճկունությունը վերաբերում է մկանների ունակությանը ձգվելու, մինչդեռ շարժունակությունը ներառում է հոդերի լիարժեք շարժման ազատությունը։ Այս երկու հասկացությունները փոխկապակցված են, սակայն պահանջում են որոշակիորեն տարբեր մոտեցումներ զարգացման համար։ Ճկունությունը հիմնականում բարելավվում է ստատիկ ձգվածքների միջոցով, մինչդեռ շարժունակությունը ավելի շատ կապված է դինամիկ շարժումների հետ։ Երկուսն էլ նպաստում են ընդհանուր ֆիզիկական ֆունկցիոնալությանը։" },
+                { "subtitle": "Ինչպես ներառել ձգվածքը առօրյայում", "text": "Կարճ ձգվածքի սեսիաները, նույնիսկ մի քանի րոպե տևողությամբ, կարող են աստիճանաբար բարելավել ընդհանուր ճկունությունը։ Օգտակար է ուշադրություն դարձնել հիմնական մկանային խմբերին, հատկապես նրանց, որոնք հաճախ լարվում են նստակյաց ապրելակերպի դեպքում։ Ձգվածքը մարզումից հետո, երբ մկանները դեռ տաք են, հաճախ ավելի արդյունավետ է, քան ցուրտ վիճակում։ Հետևողականությունը այստեղ ավելի կարևոր է, քան առանձին սեսիայի տևողությունը։" },
+                { "subtitle": "Դինամիկ շարժումների դերը", "text": "Դինամիկ ձգվածքը, որը ներառում է վերահսկվող շարժումներ ամբողջ ամպլիտուդով, հատկապես օգտակար է մարզումից առաջ։ Այն նախապատրաստում է մարմինը ակտիվության համար՝ բարելավելով արյան շրջանառությունը և հոդերի շարժունակությունը։ Պարզ շարժումներ, ինչպիսիք են ոտքերի ճոճումները կամ իրանի պտույտները, կարող են ներառվել ցանկացած տաքացման մեջ։ Այս տեսակի շարժումները նաև օգնում են բարելավել ընդհանուր մարմնի գիտակցությունը։" },
+                { "subtitle": "Երկարաժամկետ օգուտները", "text": "Ժամանակի ընթացքում բարելավված ճկունությունն ու շարժունակությունը կարող են հեշտացնել ամենօրյա գործողությունները, ինչպիսիք են կռանալը կամ ոլորվելը։ Դրանք նաև նպաստում են ավելի լավ կեցվածքին և կարող են նվազեցնել քրոնիկ անհարմարության ռիսկը։ Հասուն տարիքում այս ասպեկտների վրա աշխատելը դառնում է հատկապես արժեքավոր՝ ակտիվությունը պահպանելու համար։ Փոքր, հետևողական ջանքերը ժամանակի ընթացքում կարող են ունենալ զգալի կուտակային ազդեցություն։" }
+              ]
+            },
+            "ru": {
+              "title": "Как улучшить гибкость и подвижность",
+              "intro": "Гибкость и подвижность часто остаются в тени силовых и кардиотренировок, хотя они не менее важны для общего физического благополучия. Хорошая подвижность снижает риск травм и облегчает повседневные движения. В этой статье мы рассмотрим, как постепенно развивать эти аспекты.",
+              "sections": [
+                { "subtitle": "Разница между гибкостью и подвижностью", "text": "Гибкость относится к способности мышц растягиваться, тогда как подвижность включает полную свободу движения в суставах. Эти два понятия взаимосвязаны, но требуют несколько разных подходов к развитию. Гибкость в основном улучшается с помощью статической растяжки, тогда как подвижность больше связана с динамическими движениями. Оба аспекта способствуют общей физической функциональности." },
+                { "subtitle": "Как включить растяжку в повседневную жизнь", "text": "Короткие сессии растяжки, даже длительностью всего несколько минут, могут постепенно улучшить общую гибкость. Полезно уделять внимание основным группам мышц, особенно тем, которые часто напрягаются при сидячем образе жизни. Растяжка после тренировки, пока мышцы ещё разогреты, часто более эффективна, чем в холодном состоянии. Регулярность здесь важнее продолжительности отдельной сессии." },
+                { "subtitle": "Роль динамических движений", "text": "Динамическая растяжка, включающая контролируемые движения по полной амплитуде, особенно полезна перед тренировкой. Она подготавливает тело к активности, улучшая кровообращение и подвижность суставов. Простые движения, такие как махи ногами или повороты корпуса, можно включить в любую разминку. Такие движения также помогают улучшить общее осознание своего тела." },
+                { "subtitle": "Долгосрочные преимущества", "text": "Со временем улучшенная гибкость и подвижность способны облегчить повседневные действия, такие как наклоны или повороты. Они также способствуют лучшей осанке и могут снизить риск хронического дискомфорта. В зрелом возрасте работа над этими аспектами становится особенно ценной для сохранения активности. Небольшие, но последовательные усилия со временем могут дать значительный накопительный эффект." }
+              ]
+            },
+            "en": {
+              "title": "How to Improve Flexibility and Mobility",
+              "intro": "Flexibility and mobility are often overlooked compared to strength and cardio training, yet they matter just as much for overall physical well-being. Good mobility reduces injury risk and makes everyday movement more comfortable. In this article, we look at how to gradually develop these qualities.",
+              "sections": [
+                { "subtitle": "The Difference Between Flexibility and Mobility", "text": "Flexibility refers to a muscle's ability to stretch, while mobility involves the full range of motion available at a joint. These two concepts are connected but require somewhat different approaches to develop. Flexibility is mainly improved through static stretching, while mobility is more tied to dynamic movement. Both contribute to overall physical function." },
+                { "subtitle": "Working Stretching Into Daily Life", "text": "Short stretching sessions, even just a few minutes long, can gradually improve overall flexibility. It helps to focus on major muscle groups, especially those that tend to tighten up from a sedentary lifestyle. Stretching after a workout, while muscles are still warm, is often more effective than doing so cold. Consistency matters more here than the length of any single session." },
+                { "subtitle": "The Role of Dynamic Movement", "text": "Dynamic stretching, which involves controlled movement through a full range of motion, is especially useful before exercise. It prepares the body for activity by improving blood flow and joint mobility. Simple movements like leg swings or torso rotations can be worked into any warm-up. This type of movement also helps build better overall body awareness." },
+                { "subtitle": "The Long-Term Benefits", "text": "Over time, improved flexibility and mobility can make everyday actions, like bending or twisting, noticeably easier. They also contribute to better posture and may reduce the risk of chronic discomfort. Working on these qualities becomes especially valuable in later adulthood to help maintain overall activity. Small, consistent efforts can add up to a meaningful cumulative effect over time." }
+              ]
+            }
+          }
+        }
+      ]
+    }
+  ]
+}

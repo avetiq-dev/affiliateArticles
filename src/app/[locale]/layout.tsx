@@ -1,0 +1,58 @@
+import { notFound } from "next/navigation";
+import { isLocale, type Locale, t } from "@/lib/i18n";
+import Header from "@/components/Header";
+import Footer from "@/components/Footer";
+import VisitTracker from "@/components/VisitTracker";
+import FixedAdSlot, {
+  TOP_ANCHOR_HEIGHT_PX,
+  BOTTOM_ANCHOR_HEIGHT_PX,
+} from "@/components/ads/FixedAdSlot";
+import OverlayAdManager from "@/components/ads/OverlayAdManager";
+import { getRandomAd } from "@/lib/ads";
+
+export function generateStaticParams() {
+  return [{ locale: "hy" }, { locale: "ru" }, { locale: "en" }];
+}
+
+export default async function LocaleLayout({
+  children,
+  params,
+}: {
+  children: React.ReactNode;
+  params: Promise<{ locale: string }>;
+}) {
+  const { locale: rawLocale } = await params;
+  if (!isLocale(rawLocale)) notFound();
+  const locale = rawLocale as Locale;
+
+  const [topAd, bottomAd, leftAd, rightAd, fullPageAd, rewardedAd] = await Promise.all([
+    getRandomAd("top_anchor", "banner_thin"),
+    getRandomAd("bottom_anchor", "banner_wide"),
+    getRandomAd("left_sidebar", "portrait"),
+    getRandomAd("right_sidebar", "portrait"),
+    getRandomAd("full_page", "portrait"),
+    getRandomAd("rewarded", "portrait"),
+  ]);
+
+  return (
+    <div
+      className="flex flex-col min-h-screen"
+      style={{ paddingBottom: bottomAd ? BOTTOM_ANCHOR_HEIGHT_PX : 0 }}
+    >
+      <VisitTracker locale={locale} />
+      <FixedAdSlot locale={locale} placement="top_anchor" ad={topAd} />
+      <Header locale={locale} topOffsetPx={topAd ? TOP_ANCHOR_HEIGHT_PX : 0} />
+      <main className="flex-1 w-full max-w-6xl mx-auto px-4 py-8">{children}</main>
+      <Footer locale={locale} />
+      <FixedAdSlot locale={locale} placement="bottom_anchor" ad={bottomAd} />
+      <FixedAdSlot locale={locale} placement="left_sidebar" ad={leftAd} />
+      <FixedAdSlot locale={locale} placement="right_sidebar" ad={rightAd} />
+      <OverlayAdManager
+        fullPageAd={fullPageAd}
+        rewardedAd={rewardedAd}
+        label={t(locale, "ad_placeholder")}
+        closeLabel={t(locale, "ad_close")}
+      />
+    </div>
+  );
+}
