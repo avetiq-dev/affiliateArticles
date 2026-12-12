@@ -46,10 +46,22 @@ export default function AdBridge({
     trackPageView(pixelId);
     if (!url.searchParams.has("tracked")) {
       trackAdClick(pixelId, adId);
+      // Also count the click in our own ad-click report.
+      fetch("/api/track/ad-click", {
+        method: "POST",
+        headers: { "Content-Type": "application/json" },
+        keepalive: true,
+        body: JSON.stringify({
+          adId,
+          locale: homeHref.replace(/^\//, ""),
+          source: document.referrer || null,
+          inApp: IN_APP_RE.test(navigator.userAgent || ""),
+        }),
+      }).catch(() => {});
       url.searchParams.set("tracked", "1");
       window.history.replaceState(null, "", url.toString());
     }
-  }, [adId, pixelId]);
+  }, [adId, pixelId, homeHref]);
 
   // In a real browser: visible countdown, then go to the partner.
   useEffect(() => {

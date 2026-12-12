@@ -141,7 +141,7 @@ export default function ArticleForm({
 
   return (
     <form onSubmit={handleSubmit} className="flex flex-col gap-6">
-      <div className="bg-white rounded-xl border border-slate-200 p-5 grid grid-cols-1 md:grid-cols-4 gap-4">
+      <div className="bg-white rounded-xl border border-slate-200 p-4 sm:p-5 grid grid-cols-1 sm:grid-cols-2 md:grid-cols-4 gap-4">
         <div className="flex flex-col gap-1">
           <label className="text-xs font-medium text-slate-600">Slug</label>
           <input
@@ -193,7 +193,7 @@ export default function ArticleForm({
         </div>
       </div>
 
-      <div className="bg-white rounded-xl border border-slate-200 p-5 grid grid-cols-1 md:grid-cols-[2fr_1fr] gap-4 items-start">
+      <div className="bg-white rounded-xl border border-slate-200 p-4 sm:p-5 grid grid-cols-1 md:grid-cols-[2fr_1fr] gap-4 items-start">
         <div className="flex flex-col gap-1">
           <label className="text-xs font-medium text-slate-600">Cover image URL</label>
           <input
@@ -209,7 +209,7 @@ export default function ArticleForm({
         <ArticleImage src={content.images?.cover} alt="Cover preview" aspect="aspect-[16/10]" />
       </div>
 
-      <div className="flex gap-2">
+      <div className="flex flex-wrap gap-2">
         {locales.map((l) => (
           <button
             key={l}
@@ -224,7 +224,7 @@ export default function ArticleForm({
         ))}
       </div>
 
-      <div className="bg-white rounded-xl border border-slate-200 p-5 flex flex-col gap-4">
+      <div className="bg-white rounded-xl border border-slate-200 p-4 sm:p-5 flex flex-col gap-4">
         <div className="flex flex-col gap-1">
           <label className="text-xs font-medium text-slate-600">Title</label>
           <input
@@ -283,7 +283,7 @@ export default function ArticleForm({
         ))}
       </div>
 
-      <div className="bg-white rounded-xl border border-slate-200 p-5 flex flex-col gap-4">
+      <div className="bg-white rounded-xl border border-slate-200 p-4 sm:p-5 flex flex-col gap-4">
         <div className="flex items-center justify-between">
           <p className="text-sm font-semibold text-slate-700">Gift items ({(current.items ?? []).length})</p>
           <button
@@ -353,7 +353,7 @@ export default function ArticleForm({
         <button
           type="submit"
           disabled={saving}
-          className="bg-indigo-600 text-white rounded-md px-5 py-2 text-sm font-semibold hover:bg-indigo-700 disabled:opacity-50"
+          className="w-full sm:w-auto bg-indigo-600 text-white rounded-md px-5 py-2.5 sm:py-2 text-sm font-semibold hover:bg-indigo-700 disabled:opacity-50"
         >
           {saving ? "Saving..." : "Save article"}
         </button>

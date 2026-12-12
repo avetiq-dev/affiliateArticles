@@ -1,6 +1,7 @@
 import { createId } from "@paralleldrive/cuid2";
 import {
   boolean,
+  index,
   pgTable,
   text,
   timestamp,
@@ -52,3 +53,25 @@ export const visits = pgTable("Visit", {
   referrer: text("referrer"),
   createdAt: timestamp("createdAt").notNull().defaultNow(),
 });
+
+// One row per ad click (a visit to /go/<adId>). No foreign key on purpose,
+// so click history survives when an ad is deleted.
+export const adClicks = pgTable(
+  "AdClick",
+  {
+    id: text("id").primaryKey().$defaultFn(() => createId()),
+    adId: text("adId").notNull(),
+    placement: text("placement"),
+    visitorId: text("visitorId"),
+    locale: text("locale"),
+    sourcePath: text("sourcePath"),
+    ip: text("ip").notNull(),
+    country: text("country"),
+    browser: text("browser"),
+    os: text("os"),
+    deviceType: text("deviceType"),
+    inApp: boolean("inApp").notNull().default(false),
+    createdAt: timestamp("createdAt").notNull().defaultNow(),
+  },
+  (t) => [index("AdClick_adId_idx").on(t.adId), index("AdClick_createdAt_idx").on(t.createdAt)]
+);
