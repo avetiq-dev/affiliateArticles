@@ -3,7 +3,7 @@
 import { useEffect, useState } from "react";
 
 export default function AdminSettingsPage() {
-  const [rewardedDelaySeconds, setRewardedDelaySeconds] = useState(30);
+  const [rewardedDelaySeconds, setRewardedDelaySeconds] = useState(15);
   const [rewardedScrollPercent, setRewardedScrollPercent] = useState(0);
   const [loading, setLoading] = useState(true);
   const [saving, setSaving] = useState(false);

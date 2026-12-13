@@ -8,7 +8,7 @@ export type SiteSettings = {
 };
 
 const DEFAULTS: SiteSettings = {
-  rewardedDelaySeconds: 30,
+  rewardedDelaySeconds: 15,
   rewardedScrollPercent: 0,
 };
 
