@@ -48,7 +48,7 @@ export default function ArticleForm({
     // eslint-disable-next-line react-hooks/exhaustive-deps
   }, []);
 
-  function updateField(locale: Locale, field: "title" | "intro", value: string) {
+  function updateField(locale: Locale, field: "title" | "subtitle" | "intro", value: string) {
     setContent((prev) => ({ ...prev, [locale]: { ...prev[locale], [field]: value } }));
   }
 
@@ -234,6 +234,14 @@ export default function ArticleForm({
             required
           />
         </div>
+        <label className="flex flex-col gap-1 text-xs font-medium text-slate-600">
+          Subtitle (optional)
+          <input
+            className="border border-slate-300 rounded-md px-2 py-1.5 text-sm"
+            value={current.subtitle ?? ""}
+            onChange={(event) => updateField(activeLocale, "subtitle", event.target.value)}
+          />
+        </label>
         <div className="flex flex-col gap-1">
           <label className="text-xs font-medium text-slate-600">Intro text</label>
           <textarea
