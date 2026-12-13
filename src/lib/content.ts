@@ -12,6 +12,7 @@ export type ArticleItem = {
 
 export type ArticleLocaleContent = {
   title: string;
+  subtitle?: string;
   intro: string;
   sections: ArticleSection[]; // expect 4 entries
   items?: ArticleItem[]; // optional list of named items (e.g. gift ideas), each with its own image

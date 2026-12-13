@@ -43,6 +43,9 @@ export default async function ArticlePage({
       <h1 className="text-3xl font-extrabold text-slate-900 mt-2 mb-3 leading-tight">
         {content.title}
       </h1>
+      {content.subtitle && (
+        <p className="text-lg text-slate-600 mb-3">{content.subtitle}</p>
+      )}
       <p className="text-sm text-slate-400 mb-6">
         {t(locale, "published_on")} {article.createdAt.toLocaleDateString(locale)}
       </p>
@@ -53,16 +56,17 @@ export default async function ArticlePage({
         </div>
       )}
 
-      <p className="text-lg text-slate-700 leading-relaxed mb-8">{content.intro}</p>
+      <p className="text-lg text-slate-700 leading-relaxed mb-8 whitespace-pre-line">{content.intro}</p>
 
       <AdSlot locale={locale} variant="banner" />
 
       <div className="mt-8 flex flex-col gap-8">
         {content.sections.flatMap((section, i) => {
+          const sectionImage = images?.sections?.[i];
           const nodes = [
             <section key={i} className="flex flex-col gap-4">
-              {article.showImages && (
-                <ArticleImage src={images?.sections?.[i]} alt={section.subtitle} />
+              {article.showImages && sectionImage && (
+                <ArticleImage src={sectionImage} alt={section.subtitle} />
               )}
               <div>
                 <h2 className="text-xl font-bold text-slate-900 mb-2">{section.subtitle}</h2>
