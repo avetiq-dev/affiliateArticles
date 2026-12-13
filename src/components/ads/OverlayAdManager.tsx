@@ -34,66 +34,79 @@ export default function OverlayAdManager({
   const [closeCountdown, setCloseCountdown] = useState(0);
 
   useEffect(() => {
-    let chosen: { ad: AdRecord; kind: "full_page" | "rewarded" } | null = null;
-    if (fullPageAd) {
-      chosen = { ad: fullPageAd, kind: "full_page" };
-    } else if (rewardedAd) {
-      chosen = { ad: rewardedAd, kind: "rewarded" };
-    }
-    if (!chosen) return;
+    let cancelled = false;
+    let rewardedShown = false;
+    let fullPageTimer: ReturnType<typeof setTimeout> | undefined;
+    let rewardedTimer: ReturnType<typeof setTimeout> | undefined;
 
-    if (chosen.kind === "full_page") {
-      // Show only after both the delay has passed and the image is fully loaded.
-      let cancelled = false;
-      const delay = new Promise((r) => setTimeout(r, FULL_PAGE_SHOW_DELAY_MS));
-      Promise.all([preloadImage(chosen.ad.imageUrl), delay]).then(([loaded]) => {
-        if (cancelled || !loaded) return;
-        setActive(chosen);
+    if (fullPageAd) {
+      const delay = new Promise<void>((resolve) => {
+        fullPageTimer = setTimeout(resolve, FULL_PAGE_SHOW_DELAY_MS);
+      });
+      Promise.all([preloadImage(fullPageAd.imageUrl), delay]).then(([loaded]) => {
+        if (cancelled || rewardedShown || !loaded) return;
+        setActive({ ad: fullPageAd, kind: "full_page" });
         setCanClose(true);
       });
-      return () => {
-        cancelled = true;
-      };
     }
 
-    let minDelayPassed = false;
-    let scrolledEnough = false;
+    let delayPassed = false;
+    let scrolledEnough = rewardedScrollPercent <= 0;
     let imageLoaded = false;
-    let shown = false;
-    let cancelled = false;
 
     const tryShow = () => {
-      if (cancelled || shown || !minDelayPassed || !scrolledEnough || !imageLoaded) return;
-      shown = true;
-      setActive(chosen);
+      if (!rewardedAd || cancelled || rewardedShown || !delayPassed || !scrolledEnough || !imageLoaded) {
+        return;
+      }
+      rewardedShown = true;
+      setActive({ ad: rewardedAd, kind: "rewarded" });
       setCanClose(false);
     };
 
-    preloadImage(chosen.ad.imageUrl).then((loaded) => {
-      imageLoaded = loaded;
-      tryShow();
-    });
+    const scheduleRewarded = () => {
+      const navigation = performance.getEntriesByType("navigation")[0] as
+        | PerformanceNavigationTiming
+        | undefined;
+      const elapsed = navigation?.loadEventEnd ? performance.now() - navigation.loadEventEnd : 0;
+      rewardedTimer = setTimeout(() => {
+        delayPassed = true;
+        tryShow();
+      }, Math.max(0, rewardedDelaySeconds * 1000 - elapsed));
+    };
 
-    const minDelayTimer = setTimeout(() => {
-      minDelayPassed = true;
-      tryShow();
-    }, rewardedDelaySeconds * 1000);
-
-    const scrollThreshold = rewardedScrollPercent / 100;
     const onScroll = () => {
       const scrollable = document.documentElement.scrollHeight - window.innerHeight;
       const progress = scrollable > 0 ? window.scrollY / scrollable : 1;
-      if (progress >= scrollThreshold) {
+      if (progress >= rewardedScrollPercent / 100) {
         scrolledEnough = true;
+        window.removeEventListener("scroll", onScroll);
         tryShow();
       }
     };
-    window.addEventListener("scroll", onScroll, { passive: true });
-    onScroll();
+
+    if (rewardedAd) {
+      preloadImage(rewardedAd.imageUrl).then((loaded) => {
+        imageLoaded = loaded;
+        tryShow();
+      });
+
+      if (document.readyState === "complete") {
+        scheduleRewarded();
+      } else {
+        window.addEventListener("load", scheduleRewarded, { once: true });
+      }
+
+      if (!scrolledEnough) {
+        window.addEventListener("scroll", onScroll, { passive: true });
+        onScroll();
+      }
+    }
 
     return () => {
       cancelled = true;
-      clearTimeout(minDelayTimer);
+      clearTimeout(fullPageTimer);
+      clearTimeout(rewardedTimer);
+      window.removeEventListener("load", scheduleRewarded);
       window.removeEventListener("scroll", onScroll);
     };
   }, [fullPageAd, rewardedAd, rewardedDelaySeconds, rewardedScrollPercent]);
