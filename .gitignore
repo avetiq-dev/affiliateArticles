@@ -44,7 +44,8 @@ next-env.d.ts
 .idea/
 
 # local upload artifacts (superseded by Netlify Blobs)
-/public/uploads/
+/public/uploads/*
+!/public/uploads/ads/
 
 # Local Netlify folder
 .netlify
