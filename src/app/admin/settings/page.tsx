@@ -3,8 +3,8 @@
 import { useEffect, useState } from "react";
 
 export default function AdminSettingsPage() {
-  const [rewardedDelaySeconds, setRewardedDelaySeconds] = useState(5);
-  const [rewardedScrollPercent, setRewardedScrollPercent] = useState(50);
+  const [rewardedDelaySeconds, setRewardedDelaySeconds] = useState(30);
+  const [rewardedScrollPercent, setRewardedScrollPercent] = useState(0);
   const [loading, setLoading] = useState(true);
   const [saving, setSaving] = useState(false);
   const [error, setError] = useState("");
@@ -67,7 +67,7 @@ export default function AdminSettingsPage() {
             required
           />
           <p className="text-[11px] text-slate-400">
-            The rewarded overlay won&apos;t appear until at least this many seconds have passed.
+            The timer starts when the page finishes loading.
           </p>
         </div>
 
@@ -85,7 +85,7 @@ export default function AdminSettingsPage() {
             required
           />
           <p className="text-[11px] text-slate-400">
-            The rewarded overlay also waits until the visitor has scrolled this far down the page.
+            Set to 0 to show the rewarded overlay without requiring the visitor to scroll.
           </p>
         </div>
 

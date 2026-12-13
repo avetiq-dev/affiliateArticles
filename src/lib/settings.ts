@@ -8,8 +8,8 @@ export type SiteSettings = {
 };
 
 const DEFAULTS: SiteSettings = {
-  rewardedDelaySeconds: 5,
-  rewardedScrollPercent: 50,
+  rewardedDelaySeconds: 30,
+  rewardedScrollPercent: 0,
 };
 
 export async function getSettings(): Promise<SiteSettings> {
