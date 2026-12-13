@@ -7,8 +7,6 @@ import { preloadImage } from "./useImageReady";
 
 const FULL_PAGE_SHOW_DELAY_MS = 1500;
 const FULL_PAGE_AUTO_DISMISS_MS = 8000;
-const REWARDED_MIN_DELAY_MS = 5000;
-const REWARDED_SCROLL_THRESHOLD = 0.5;
 const REWARDED_CLOSE_DELAY_MS = 5000;
 const REWARDED_AUTO_DISMISS_MS = 20000;
 
@@ -18,12 +16,16 @@ export default function OverlayAdManager({
   label,
   closeLabel,
   locale,
+  rewardedDelaySeconds,
+  rewardedScrollPercent,
 }: {
   fullPageAd: AdRecord | null;
   rewardedAd: AdRecord | null;
   label: string;
   closeLabel: string;
   locale: string;
+  rewardedDelaySeconds: number;
+  rewardedScrollPercent: number;
 }) {
   const [active, setActive] = useState<{ ad: AdRecord; kind: "full_page" | "rewarded" } | null>(
     null
@@ -75,12 +77,13 @@ export default function OverlayAdManager({
     const minDelayTimer = setTimeout(() => {
       minDelayPassed = true;
       tryShow();
-    }, REWARDED_MIN_DELAY_MS);
+    }, rewardedDelaySeconds * 1000);
 
+    const scrollThreshold = rewardedScrollPercent / 100;
     const onScroll = () => {
       const scrollable = document.documentElement.scrollHeight - window.innerHeight;
       const progress = scrollable > 0 ? window.scrollY / scrollable : 1;
-      if (progress >= REWARDED_SCROLL_THRESHOLD) {
+      if (progress >= scrollThreshold) {
         scrolledEnough = true;
         tryShow();
       }
@@ -93,7 +96,7 @@ export default function OverlayAdManager({
       clearTimeout(minDelayTimer);
       window.removeEventListener("scroll", onScroll);
     };
-  }, [fullPageAd, rewardedAd]);
+  }, [fullPageAd, rewardedAd, rewardedDelaySeconds, rewardedScrollPercent]);
 
   useEffect(() => {
     if (!active) return;

@@ -11,6 +11,7 @@ import FixedAdSlot, {
 import OverlayAdManager from "@/components/ads/OverlayAdManager";
 import { getRandomAd } from "@/lib/ads";
 import { isFacebookBotRequest } from "@/lib/facebookBot";
+import { getSettings } from "@/lib/settings";
 
 // Pages read articles and ads from the database, so render them per request
 // instead of at build time (the database isn't reachable during the build).
@@ -41,6 +42,7 @@ export default async function LocaleLayout({
         getRandomAd("full_page", "portrait"),
         getRandomAd("rewarded", "portrait"),
       ]);
+  const { rewardedDelaySeconds, rewardedScrollPercent } = await getSettings();
 
   return (
     <div
@@ -64,6 +66,8 @@ export default async function LocaleLayout({
         label={t(locale, "ad_placeholder")}
         closeLabel={t(locale, "ad_close")}
         locale={locale}
+        rewardedDelaySeconds={rewardedDelaySeconds}
+        rewardedScrollPercent={rewardedScrollPercent}
       />
     </div>
   );

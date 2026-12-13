@@ -2,6 +2,7 @@ import { createId } from "@paralleldrive/cuid2";
 import {
   boolean,
   index,
+  integer,
   pgTable,
   text,
   timestamp,
@@ -75,3 +76,10 @@ export const adClicks = pgTable(
   },
   (t) => [index("AdClick_adId_idx").on(t.adId), index("AdClick_createdAt_idx").on(t.createdAt)]
 );
+
+// Single-row table holding site-wide settings.
+export const settings = pgTable("Setting", {
+  id: text("id").primaryKey().default("singleton"),
+  rewardedDelaySeconds: integer("rewardedDelaySeconds").notNull().default(5),
+  rewardedScrollPercent: integer("rewardedScrollPercent").notNull().default(50),
+});
